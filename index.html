@@ -55,6 +55,14 @@ nav button.on{color:var(--acc);font-weight:700}
 const CATS=["À la une","France","International","Économie","Technologie","Culture et société","Environnement et sciences"];
 const TABS=[["home","Accueil"],["news","Actualités"],["concours","Concours"],["quiz","Quiz"],["archives","Archives"]];
 const CONCOURS=[
+["Chiffres à retenir (relevés le 11 décembre 2026)",[
+"Population : 69,1 millions d’habitants au 1er janvier 2026 (+0,25 % sur un an). En 2025, il y a eu plus de décès que de naissances pour la première fois depuis la Seconde Guerre mondiale ; fécondité de 1,56 enfant par femme. Source : Insee, bilan démographique, janvier 2026.",
+"Croissance : le PIB recule de 0,2 % au 3e trimestre 2026 (après 0,0 % au 2e trimestre et −0,2 % au 1er). L’acquis de croissance pour 2026 est de +0,1 %, loin des 0,5 % espérés par le gouvernement. Source : Insee, résultats détaillés du 27 novembre 2026.",
+"Inflation : les prix à la consommation augmentent de 2,8 % sur un an en novembre 2026, après +3,4 % en octobre. L’énergie pèse beaucoup dans la hausse. Source : Insee, novembre 2026.",
+"Chômage : 8,2 % de la population active au 3e trimestre 2026 (au sens du BIT), soit environ 2,63 millions de chômeurs ; 0,4 point de plus que l’an dernier. Source : Insee, 10 novembre 2026.",
+"Déficit public : 5,1 % du PIB en 2025 (152,5 milliards d’euros), après 5,8 % en 2024. Source : Insee, 27 mars 2026.",
+"Dette publique : 3 595,5 milliards d’euros fin juin 2026, soit 119,0 % du PIB, un record (115,6 % fin 2025). Source : Insee, 29 septembre 2026.",
+"Repère européen (critères de Maastricht) : déficit public de 3 % du PIB maximum et dette publique de 60 % du PIB maximum."]],
 ["Institutions françaises",[
 "Constitution de la Ve République : adoptée en 1958.",
 "Président de la République : élu pour 5 ans au suffrage universel direct, chef des armées, nomme le Premier ministre.",
@@ -72,8 +80,13 @@ const CONCOURS=[
 "ONU : le Conseil de sécurité compte 15 membres dont 5 permanents avec droit de veto (États-Unis, Russie, Chine, France, Royaume-Uni).",
 "OTAN : alliance militaire fondée en 1949 ; l’article 5 prévoit la défense collective.",
 "OMC : Organisation mondiale du commerce, siège à Genève."]]];
-const SOON=["Chiffres à retenir","Personnalités à connaître","Grands débats"];
+const SOON=["Personnalités à connaître","Grands débats"];
 const QUIZ=[
+{q:"Quel est le taux de chômage (au sens du BIT) en France au 3e trimestre 2026 ?",o:["6,4 %","7,3 %","8,2 %","9,5 %"],a:2,e:"Selon l’Insee, le taux de chômage est de 8,2 % au 3e trimestre 2026 (environ 2,63 millions de chômeurs)."},
+{q:"À combien s’élève la dette publique française fin juin 2026 ?",o:["91 % du PIB","105 % du PIB","119,0 % du PIB","135 % du PIB"],a:2,e:"La dette atteint 3 595,5 milliards d’euros, soit 119,0 % du PIB (Insee, 29 septembre 2026)."},
+{q:"Quel était le déficit public de la France en 2025 ?",o:["3,0 % du PIB","5,1 % du PIB","7,4 % du PIB","2,2 % du PIB"],a:1,e:"Le déficit public est de 5,1 % du PIB en 2025, après 5,8 % en 2024 (Insee)."},
+{q:"Quel est le plafond de déficit public fixé par les critères de Maastricht ?",o:["1 % du PIB","3 % du PIB","5 % du PIB","10 % du PIB"],a:1,e:"Les critères de Maastricht fixent un déficit maximum de 3 % du PIB et une dette maximum de 60 % du PIB."},
+{q:"Quelle est la population de la France au 1er janvier 2026 ?",o:["64,2 millions","67,0 millions","69,1 millions","72,5 millions"],a:2,e:"L’Insee estime la population à 69,1 millions d’habitants au 1er janvier 2026."},
 {q:"Quelle est la durée du mandat du Président de la République française ?",o:["4 ans","5 ans","6 ans","7 ans"],a:1,e:"Le Président est élu pour 5 ans au suffrage universel direct."},
 {q:"Combien y a-t-il de députés à l’Assemblée nationale ?",o:["348","577","720","101"],a:1,e:"L’Assemblée nationale compte 577 députés. Le Sénat compte 348 sénateurs."},
 {q:"Quelle institution vérifie qu’une loi respecte la Constitution ?",o:["Le Conseil d’État","La Cour de cassation","Le Conseil constitutionnel","Le Sénat"],a:2,e:"C’est le rôle du Conseil constitutionnel (9 membres nommés pour 9 ans)."},
@@ -98,7 +111,7 @@ function news(){
   const l=filter==="Toutes"?NEWS.items:by(filter);
   return `<div class="chips">${["Toutes",...CATS].map(c=>`<button class="chip ${c===filter?"on":""}" data-f="${c}">${c}</button>`).join("")}</div>`+updNote()+(l.map(i=>card(i)).join("")||"")}
 function concours(){
-  return `<p class="note">Notions de base, stables dans le temps. Les rubriques ci-dessous seront ajoutées avec leurs sources.</p>`+
+  return `<p class="note">Les chiffres sont datés et sourcés (Insee) : ils évoluent, vérifie toujours la date. Les institutions sont des notions stables.</p>`+
   CONCOURS.map(([t,l],k)=>`<details ${k?"":"open"}><summary>${t}</summary><ul>${l.map(x=>`<li>${x}</li>`).join("")}</ul></details>`).join("")+
   SOON.map(t=>`<details><summary>${t}</summary><p class="note">En préparation : contenu à venir, avec chiffres sourcés.</p></details>`).join("")}
 function hist(){try{return JSON.parse(localStorage.getItem("twr_quiz")||"[]")}catch(e){return[]}}
