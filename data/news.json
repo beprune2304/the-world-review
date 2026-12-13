@@ -1,75 +1,460 @@
 {
- "updated": "2026-12-12T06:16:47.764Z",
+ "updated": "2026-12-13T06:54:23.919Z",
  "items": [
   {
    "cat": "À la une",
+   "src": "Le Monde",
+   "title": "La Serbie entame un deuil national de trois jours après l’explosion meurtière d’une usine ; la piste d’un sabotage n’est pas exclue",
+   "link": "https://www.lemonde.fr/international/article/2026/12/13/la-serbie-entame-un-deuil-national-de-trois-jours-apres-l-explosion-meurtiere-d-une-usine-la-piste-d-un-sabotage-n-est-pas-exclue_6821355_3210.html",
+   "date": "2026-12-13T06:40:33.000Z"
+  },
+  {
+   "cat": "À la une",
    "src": "BBC",
-   "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-   "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-12T06:02:14.000Z"
+   "title": "Palace warning over Andrew bankers' North Korea links",
+   "link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T06:01:25.000Z"
   },
   {
    "cat": "Culture et société",
    "src": "Le Monde",
-   "title": "Les beaux livres de cinéma sélectionnés par « Le Monde des livres » pour Noël : les Champs-Elysées, le kung-fu, Marilyn Monroe, David Lynch",
-   "link": "https://www.lemonde.fr/livres/article/2026/12/12/les-beaux-livres-de-cinema-selectionnes-par-le-monde-des-livres-pour-noel-les-champs-elysees-le-kung-fu-marilyn-monroe-david-lynch_6821130_3260.html",
-   "date": "2026-12-12T06:00:25.000Z"
+   "title": "Quels coffrets DVD et Blu-ray offrir pour Noël 2026 ? Les 12 choix du « Monde »",
+   "link": "https://www.lemonde.fr/culture/article/2026/12/13/quels-coffrets-dvd-et-blu-ray-offrir-pour-noel-2026-les-12-choix-du-monde_6821354_3246.html",
+   "date": "2026-12-13T06:00:07.000Z"
   },
   {
    "cat": "Culture et société",
    "src": "Le Monde",
-   "title": "En dix ans, la Fondation H a mis Madagascar sur la carte de l’art contemporain",
-   "link": "https://www.lemonde.fr/culture/article/2026/12/12/en-dix-ans-la-fondation-h-a-mis-madagascar-sur-la-carte-de-l-art-contemporain_6821129_3246.html",
-   "date": "2026-12-12T06:00:22.000Z"
+   "title": "A Paris, ils apprennent le yiddish pour renouer avec leur histoire familiale : « C’était une manière de reprendre le flambeau de la transmission culturelle »",
+   "link": "https://www.lemonde.fr/m-le-mag/article/2026/12/13/a-paris-ils-apprennent-le-yiddish-pour-renouer-avec-leur-histoire-familiale-c-etait-une-maniere-de-reprendre-le-flambeau-de-la-transmission-culturelle_6821353_4500055.html",
+   "date": "2026-12-13T06:00:04.000Z"
+  },
+  {
+   "cat": "À la une",
+   "src": "Le Monde",
+   "title": "Donald Trump écarte l’hypothèse d’une intervention militaire imminente à Cuba",
+   "link": "https://www.lemonde.fr/international/article/2026/12/13/cuba-donald-trump-ecarte-une-intervention-militaire-imminente_6821352_3210.html",
+   "date": "2026-12-13T05:43:02.000Z"
+  },
+  {
+   "cat": "À la une",
+   "src": "Le Monde",
+   "title": "EN DIRECT, présidentielle 2027 : s’allier à Jean-Luc Mélenchon ou maintenir une candidature autonome ? Le résultat de la consultation des Ecologistes bientôt dévoilé",
+   "link": "https://www.lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-s-allier-a-jean-luc-melenchon-ou-maintenir-une-candidature-autonome-le-resultat-de-la-consultation-des-ecologistes-devoile_6821351_823448.html",
+   "date": "2026-12-13T05:04:15.000Z"
+  },
+  {
+   "cat": "Technologie",
+   "src": "Le Monde",
+   "title": "« Les contenus générés par IA ne sont pas des livres » : Muriel Barbery, Philippe Jaenada, Virginie Despentes, Hervé Le Tellier et plus de 170 écrivains s’inquiètent des attaques contre la création et le savoir",
+   "link": "https://www.lemonde.fr/idees/article/2026/12/13/les-contenus-generes-par-ia-ne-sont-pas-des-livres-muriel-barbery-philippe-jaenada-virginie-despentes-herve-le-tellier-et-plus-de-170-ecrivains-s-inquietent-des-attaques-contre-la-creation-et-le-savoir_6821350_3232.html",
+   "date": "2026-12-13T05:00:39.000Z"
+  },
+  {
+   "cat": "À la une",
+   "src": "Le Monde",
+   "title": "Ara Norenzayan, professeur de psychologie : « La création de dieux omniscients a permis l’émergence de sociétés à grande échelle »",
+   "link": "https://www.lemonde.fr/le-monde-des-religions/article/2026/12/13/ara-norenzayan-professeur-de-psychologie-la-creation-de-dieux-omniscients-a-permis-l-emergence-de-societes-a-grande-echelle_6821349_6038514.html",
+   "date": "2026-12-13T05:00:36.000Z"
+  },
+  {
+   "cat": "Économie",
+   "src": "Le Monde",
+   "title": "Mercedes Erra, publicitaire : « Une fois passé la frontière franco-espagnole, je n’ai plus été la même »",
+   "link": "https://www.lemonde.fr/societe/article/2026/12/13/mercedes-erra-publicitaire-une-fois-passe-la-frontiere-franco-espagnole-je-n-ai-plus-ete-la-meme_6821348_3224.html",
+   "date": "2026-12-13T05:00:33.000Z"
   },
   {
    "cat": "International",
+   "src": "Le Monde",
+   "title": "En Ukraine, la défense antiaérienne peine à s’adapter au cycle très court des innovations russes",
+   "link": "https://www.lemonde.fr/international/article/2026/12/13/en-ukraine-la-defense-antiaerienne-peine-a-s-adapter-au-cycle-tres-court-des-innovations-russes_6821347_3210.html",
+   "date": "2026-12-13T05:00:28.000Z"
+  },
+  {
+   "cat": "Culture et société",
+   "src": "Le Monde",
+   "title": "Dans l’intimité de Claude Monet en cinq photos",
+   "link": "https://www.lemonde.fr/culture/article/2026/12/13/dans-l-intimite-de-claude-monet-en-cinq-photos_6821346_3246.html",
+   "date": "2026-12-13T05:00:25.000Z"
+  },
+  {
+   "cat": "International",
+   "src": "Le Monde",
+   "title": "Qu’est-ce que le zouglou, ce genre musical contestataire né en Côte d’Ivoire ? Comprendre en trois minutes",
+   "link": "https://www.lemonde.fr/afrique/video/2026/12/13/qu-est-ce-que-le-zouglou-ce-genre-musical-contestataire-ne-en-cote-d-ivoire-comprendre-en-trois-minutes_6821345_3212.html",
+   "date": "2026-12-13T05:00:22.000Z"
+  },
+  {
+   "cat": "À la une",
+   "src": "Le Monde",
+   "title": "Comment l’eau augmentée est devenue le carburant préféré des sportifs et des sous-hydratés",
+   "link": "https://www.lemonde.fr/m-perso/article/2026/12/13/comment-l-eau-augmentee-est-devenue-le-carburant-prefere-des-sportifs-et-des-sous-hydrates_6821344_4497916.html",
+   "date": "2026-12-13T05:00:10.000Z"
+  },
+  {
+   "cat": "Économie",
+   "src": "Le Monde",
+   "title": "PEA : changer de banque ou de courtier, un transfert qui peut virer au parcours du combattant",
+   "link": "https://www.lemonde.fr/argent/article/2026/12/13/pea-changer-de-banque-ou-de-courtier-un-transfert-qui-peut-virer-au-parcours-du-combattant_6821343_1657007.html",
+   "date": "2026-12-13T05:00:09.000Z"
+  },
+  {
+   "cat": "Environnement et sciences",
+   "src": "Le Monde",
+   "title": "Les plus belles étoiles filantes de l’année s’offrent à vous dans la nuit de dimanche à lundi",
+   "link": "https://www.lemonde.fr/sciences/article/2026/12/13/les-plus-belles-etoiles-filantes-de-l-annee-s-offrent-a-vous-dans-la-nuit-de-dimanche-a-lundi_6821342_1650684.html",
+   "date": "2026-12-13T05:00:07.000Z"
+  },
+  {
+   "cat": "International",
+   "src": "Le Monde",
+   "title": "Israël : manifestations rivales à Tel-Aviv entre partisans de Gadi Eisenkot et de Benyamin Nétanyahou",
+   "link": "https://www.lemonde.fr/international/article/2026/12/13/israel-manifestations-rivales-a-tel-aviv-entre-partisans-de-gadi-eisenkot-et-de-benyamin-netanyahou_6821341_3210.html",
+   "date": "2026-12-13T04:45:55.000Z"
+  },
+  {
+   "cat": "À la une",
+   "src": "Le Monde",
+   "title": "« Il va la bouffer » : comment Claudia Sheinbaum tient tête à Donald Trump pour assurer les intérêts du Mexique",
+   "link": "https://www.lemonde.fr/international/article/2026/12/13/il-va-la-bouffer-comment-claudia-sheinbaum-tient-tete-a-donald-trump-pour-assurer-les-interets-du-mexique_6821340_3210.html",
+   "date": "2026-12-13T04:45:12.000Z"
+  },
+  {
+   "cat": "Culture et société",
+   "src": "Le Monde",
+   "title": "En Eure-et-Loir, la Sacem entrouvre les portes de sa caverne qui regorge de partitions, de documents rares et d’histoires cocasses",
+   "link": "https://www.lemonde.fr/culture/article/2026/12/13/en-eure-et-loir-la-sacem-entrouvre-les-portes-de-sa-caverne-qui-regorge-de-partitions-de-documents-rares-et-d-histoires-cocasses_6821339_3246.html",
+   "date": "2026-12-13T04:15:09.000Z"
+  },
+  {
+   "cat": "International",
+   "src": "BBC",
+   "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+   "link": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T04:13:21.000Z"
+  },
+  {
+   "cat": "À la une",
+   "src": "Le Monde",
+   "title": "EN DIRECT, guerre en Ukraine : Vladimir Poutine participera au sommet du G20 par visioconférence, selon Donald Trump",
+   "link": "https://www.lemonde.fr/international/live/2026/12/13/en-direct-guerre-en-ukraine-vladimir-poutine-participera-au-sommet-du-g20-par-visioconference-selon-donald-trump_6821338_3210.html",
+   "date": "2026-12-13T04:00:29.000Z"
+  },
+  {
+   "cat": "France",
+   "src": "Le Monde",
+   "title": "Présidentielle 2027 : David Lisnard, le candidat, est-il plus libéral que David Lisnard, le maire de Cannes ?",
+   "link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/13/presidentielle-2027-david-lisnard-le-candidat-est-il-plus-liberal-que-david-lisnard-le-maire-de-cannes_6821337_4355770.html",
+   "date": "2026-12-13T04:00:09.000Z"
+  },
+  {
+   "cat": "France",
+   "src": "Le Monde",
+   "title": "En Seine-Maritime et dans l’Eure, deux maires mettent en place une aide au carburant : « J’ai déjà fait un plein avec, c’est toujours bon à prendre »",
+   "link": "https://www.lemonde.fr/politique/article/2026/12/13/en-seine-maritime-et-dans-l-eure-deux-maires-mettent-en-place-une-aide-au-carburant-j-ai-deja-fait-un-plein-avec-c-est-toujours-bon-a-prendre_6821336_823448.html",
+   "date": "2026-12-13T04:00:09.000Z"
+  },
+  {
+   "cat": "Culture et société",
+   "src": "Le Monde",
+   "title": "Miss France 2027 : Shana Mendes, Miss Nord-Pas-de-Calais, est couronnée à 19 ans",
+   "link": "https://www.lemonde.fr/culture/article/2026/12/13/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-est-couronnee-a-19-ans_6821335_3246.html",
+   "date": "2026-12-13T03:42:44.000Z"
+  },
+  {
+   "cat": "À la une",
+   "src": "BBC",
+   "title": "Burnham says plan will address 'social vandalism' of austerity",
+   "link": "https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T03:07:27.000Z"
+  },
+  {
+   "cat": "International",
+   "src": "Le Monde",
+   "title": "Au Vietnam, bienvenue à « VinCity », la ville où tout est construit et contrôlé par Vingroup : immeubles, écoles, hôpital, université, voitures…",
+   "link": "https://www.lemonde.fr/m-le-mag/article/2026/12/13/au-vietnam-bienvenue-a-vincity-la-ville-ou-tout-est-construit-et-controle-par-vingroup-immeubles-ecoles-hopital-universite-voitures_6821302_4500055.html",
+   "date": "2026-12-13T03:00:09.000Z"
+  },
+  {
+   "cat": "International",
+   "src": "BBC",
+   "title": "Escaped tiger recaptured alive in India after a week on loose",
+   "link": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T02:25:54.000Z"
+  },
+  {
+   "cat": "France",
+   "src": "Le Monde",
+   "title": "Présidentielle 2027 : Les Ecologistes dans l’attente des résultats de leur consultation sur le ralliement à Jean-Luc Mélenchon",
+   "link": "https://www.lemonde.fr/politique/article/2026/12/13/presidentielle-les-ecologistes-dans-l-attente-des-resultats-de-la-consultation-sur-le-ralliement-a-jean-luc-melenchon_6821269_823448.html",
+   "date": "2026-12-13T01:27:36.000Z"
+  },
+  {
+   "cat": "À la une",
+   "src": "BBC",
+   "title": "'We called it our morning coffee': The deadly rise of cocaine in everyday life",
+   "link": "https://www.bbc.co.uk/news/articles/cqde1jzkkw5wo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T01:08:30.000Z"
+  },
+  {
+   "cat": "À la une",
+   "src": "BBC",
+   "title": "Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud",
+   "link": "https://www.bbc.co.uk/news/articles/cj752gxznryxo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T00:28:39.000Z"
+  },
+  {
+   "cat": "International",
+   "src": "BBC",
+   "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+   "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T00:13:23.000Z"
+  },
+  {
+   "cat": "À la une",
+   "src": "BBC",
+   "title": "Christmas rail travel and last day for post: Your essential guide to the festive period",
+   "link": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T00:10:35.000Z"
+  },
+  {
+   "cat": "À la une",
+   "src": "BBC",
+   "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
+   "link": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T00:03:30.000Z"
+  },
+  {
+   "cat": "À la une",
+   "src": "BBC",
+   "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
+   "link": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-13T00:02:27.000Z"
+  },
+  {
+   "cat": "France",
+   "src": "Le Monde",
+   "title": "Jean-Christophe Mitterrand, ex-conseiller aux affaires africaines et fils aîné de François Mitterrand, est mort à 79 ans",
+   "link": "https://www.lemonde.fr/disparitions/article/2026/12/13/jean-christophe-mitterrand-ex-conseiller-aux-affaires-africaines-et-fils-aine-de-francois-mitterrand-meurt-a-79-ans_6821236_3382.html",
+   "date": "2026-12-13T00:00:28.000Z"
+  },
+  {
+   "cat": "À la une",
+   "src": "Le Monde",
+   "title": "Le Canada et l’Inde signent un accord de libre-échange « historique »",
+   "link": "https://www.lemonde.fr/international/article/2026/12/13/le-canada-et-l-inde-signent-un-accord-de-libre-echange-historique_6821207_3210.html",
+   "date": "2026-12-12T23:12:42.000Z"
+  },
+  {
+   "cat": "À la une",
+   "src": "BBC",
+   "title": "500 applications and no luck: A top student's battle to find a job in China",
+   "link": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-12T22:59:55.000Z"
+  },
+  {
+   "cat": "France",
+   "src": "Le Monde",
+   "title": "Gérard Filoche, ancienne figure de l’aile gauche du Parti socialiste, est mort à l’âge de 80 ans",
+   "link": "https://www.lemonde.fr/disparitions/article/2026/12/12/gerard-filoche-ancienne-figure-de-l-aile-gauche-du-parti-socialiste-est-mort-a-l-age-de-80-ans_6821205_3382.html",
+   "date": "2026-12-12T21:04:43.000Z"
+  },
+  {
+   "cat": "Économie",
+   "src": "Le Monde",
+   "title": "Les ministères de la santé, du travail et de l’économie visés par des cyberattaques, sans vol de données",
+   "link": "https://www.lemonde.fr/pixels/article/2026/12/12/les-ministeres-de-la-sante-du-travail-et-de-l-economie-vises-par-des-cyberattaques-sans-vol-de-donnees_6821192_4408997.html",
+   "date": "2026-12-12T20:39:54.000Z"
+  },
+  {
+   "cat": "Environnement et sciences",
+   "src": "Le Monde",
+   "title": "Le Pérou a perdu près de 60 % de sa surface glacière en 62 ans en raison du réchauffement climatique, selon le ministère de l’environnement",
+   "link": "https://www.lemonde.fr/planete/article/2026/12/12/le-perou-a-perdu-pres-de-60-de-sa-surface-glaciere-en-62-ans-en-raison-du-rechauffement-climatique-selon-le-ministere-de-l-environnement_6821204_3244.html",
+   "date": "2026-12-12T20:29:18.000Z"
+  },
+  {
+   "cat": "France",
+   "src": "Le Monde",
+   "title": "Budget 2027 : l’Etat et ses opérateurs assumeront « plus de la moitié » de l’effort supplémentaire de 4 milliards d’euros, annonce le ministre de l’économie, Roland Lescure",
+   "link": "https://www.lemonde.fr/politique/article/2026/12/12/budget-2027-l-etat-et-ses-operateurs-assumeront-plus-de-la-moitie-de-l-effort-supplementaire-de-4-milliards-d-euros-annonce-le-ministre-de-l-economie-roland-lescure_6821203_823448.html",
+   "date": "2026-12-12T20:05:45.000Z"
+  },
+  {
+   "cat": "International",
+   "src": "BBC",
+   "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+   "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-12T19:36:43.000Z"
+  },
+  {
+   "cat": "International",
+   "src": "BBC",
+   "title": "Belgium's prime minister resigns after failed budget negotiations",
+   "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-12T19:03:04.000Z"
+  },
+  {
+   "cat": "France",
+   "src": "Le Monde",
+   "title": "Aux Antilles, Emmanuel Macron inaugure le CHU de Guadeloupe et annonce une réunion à la mi-janvier au sujet de l’eau potable",
+   "link": "https://www.lemonde.fr/politique/article/2026/12/12/aux-antilles-emmanuel-macron-inaugure-le-chu-de-guadeloupe-et-annonce-une-reunion-a-la-mi-janvier-au-sujet-de-l-eau-potable_6821199_823448.html",
+   "date": "2026-12-12T18:25:24.000Z"
+  },
+  {
+   "cat": "Économie",
+   "src": "Le Monde",
+   "title": "« Le bitcoin pourrait devoir s’appuyer sur des mécanismes de coordination qu’il avait voulu dépasser »",
+   "link": "https://www.lemonde.fr/idees/article/2026/12/12/le-bitcoin-pourrait-devoir-s-appuyer-sur-des-mecanismes-de-coordination-qu-il-avait-voulu-depasser_6821191_3232.html",
+   "date": "2026-12-12T17:30:13.000Z"
+  },
+  {
+   "cat": "Environnement et sciences",
+   "src": "Le Monde",
+   "title": "Les 12 meilleurs livres de sciences à offrir pour Noël 2026",
+   "link": "https://www.lemonde.fr/sciences/article/2026/12/12/les-12-meilleurs-livres-de-sciences-a-offrir-pour-noel-2026_6821190_1650684.html",
+   "date": "2026-12-12T17:00:08.000Z"
+  },
+  {
+   "cat": "Culture et société",
+   "src": "Le Monde",
+   "title": "« Flow », sur Arte.tv : l’époustouflant périple d’un chat noir dans un monde postapocalyptique",
+   "link": "https://www.lemonde.fr/culture/article/2026/12/12/flow-sur-arte-tv-l-epoustouflant-periple-d-un-chat-noir-dans-un-monde-postapocalyptique_6821187_3246.html",
+   "date": "2026-12-12T16:30:07.000Z"
+  },
+  {
+   "cat": "Environnement et sciences",
+   "src": "Le Monde",
+   "title": "La filière des sapins de Noël, sévèrement touchée par la sécheresse et les canicules, cherche à s’adapter au changement climatique",
+   "link": "https://www.lemonde.fr/planete/article/2026/12/12/la-filiere-des-sapins-de-noel-severement-touchee-par-la-secheresse-et-les-canicules-cherche-a-s-adapter-au-changement-climatique_6821183_3244.html",
+   "date": "2026-12-12T16:00:03.000Z"
+  },
+  {
+   "cat": "Environnement et sciences",
+   "src": "Le Monde",
+   "title": "Catastrophes naturelles : promulgation de la loi introduisant la « réparation résiliente », qui permet de mieux reconstruire",
+   "link": "https://www.lemonde.fr/politique/article/2026/12/12/catastrophes-naturelles-promulgation-de-la-loi-introduisant-la-reparation-resiliente-qui-permet-de-mieux-reconstruire_6821181_823448.html",
+   "date": "2026-12-12T15:03:47.000Z"
+  },
+  {
+   "cat": "Culture et société",
+   "src": "Le Monde",
+   "title": "Pour les fêtes de Noël, l’Opéra de Paris multiplie les ballets",
+   "link": "https://www.lemonde.fr/culture/article/2026/12/12/pour-les-fetes-de-noel-l-opera-de-paris-multiplie-les-ballets_6821178_3246.html",
+   "date": "2026-12-12T15:00:14.000Z"
+  },
+  {
+   "cat": "Culture et société",
+   "src": "Le Monde",
+   "title": "Le tandem improbable d’Emmanuel Macron et Gilles Simeoni pour sauver le processus sur l’autonomie de la Corse",
+   "link": "https://www.lemonde.fr/politique/article/2026/12/12/le-tandem-improbable-d-emmanuel-macron-et-gilles-simeoni-pour-sauver-le-processus-sur-l-autonomie-de-la-corse_6821177_823448.html",
+   "date": "2026-12-12T15:00:11.000Z"
+  },
+  {
+   "cat": "Technologie",
+   "src": "Le Monde",
+   "title": "« Le bitcoin n’a tenu aucune de ses promesses profondes, l’effondrement ne fait que commencer »",
+   "link": "https://www.lemonde.fr/idees/article/2026/12/12/le-bitcoin-n-a-tenu-aucune-de-ses-promesses-profondes-l-effondrement-ne-fait-que-commencer_6821179_3232.html",
+   "date": "2026-12-12T15:00:09.000Z"
+  },
+  {
+   "cat": "Culture et société",
+   "src": "Le Monde",
+   "title": "La première fois qu’on accompagne son parent chez le médecin : « Je l’ai amenée en étant sa fille, je suis ressortie en étant sa mère »",
+   "link": "https://www.lemonde.fr/intimites/article/2026/12/12/la-premiere-fois-qu-on-accompagne-son-parent-chez-le-medecin-je-l-ai-amenee-en-etant-sa-fille-je-suis-ressortie-en-etant-sa-mere_6821172_6190330.html",
+   "date": "2026-12-12T14:00:05.000Z"
+  },
+  {
+   "cat": "Culture et société",
+   "src": "Le Monde",
+   "title": "Le retour des « bonnes manières », vues comme un atout social précieux : « Quand je rentre dans mon village, je me tiens bien droit à table »",
+   "link": "https://www.lemonde.fr/m-perso/article/2026/12/12/le-retour-des-bonnes-manieres-vues-comme-un-atout-social-precieux-quand-je-rentre-dans-mon-village-je-me-tiens-bien-droit-a-table_6821169_4497916.html",
+   "date": "2026-12-12T13:30:06.000Z"
+  },
+  {
+   "cat": "Environnement et sciences",
+   "src": "Le Monde",
+   "title": "En France, la difficile course aux petits réacteurs nucléaires",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/12/en-france-la-difficile-course-aux-petits-reacteurs-nucleaires_6821166_3234.html",
+   "date": "2026-12-12T13:00:20.000Z"
+  },
+  {
+   "cat": "Culture et société",
+   "src": "Le Monde",
+   "title": "Pour le réalisateur Travis Knight, « “Wildwood. La prophétie de la forêt” est une histoire qui parle d’amour, de perte et de deuil »",
+   "link": "https://www.lemonde.fr/culture/article/2026/12/12/pour-le-realisateur-travis-knight-wildwood-la-prophetie-de-la-foret-est-une-histoire-qui-parle-d-amour-de-perte-et-de-deuil_6821163_3246.html",
+   "date": "2026-12-12T13:00:10.000Z"
+  },
+  {
+   "cat": "International",
+   "src": "BBC",
+   "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+   "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-12T12:44:39.000Z"
+  },
+  {
+   "cat": "Culture et société",
+   "src": "Le Monde",
+   "title": "Présidentielle 2027 : le Syndicat de la magistrature, de plus en plus critiqué pour ses prises de position, se prépare au pire",
+   "link": "https://www.lemonde.fr/societe/article/2026/12/12/de-plus-en-plus-critique-pour-ses-prises-de-position-le-syndicat-de-la-magistrature-se-prepare-au-pire_6821157_3224.html",
+   "date": "2026-12-12T11:15:08.000Z"
+  },
+  {
+   "cat": "Économie",
+   "src": "BBC",
+   "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+   "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-12T11:14:55.000Z"
+  },
+  {
+   "cat": "Environnement et sciences",
+   "src": "Le Monde",
+   "title": "Jean Pisani-Ferry : « L’objectif de neutralité climatique fait consensus parmi les candidats à la présidentielle 2027, mais ils divergent sur les priorités, les moyens et la stratégie pour l’atteindre »",
+   "link": "https://www.lemonde.fr/idees/article/2026/12/12/jean-pisani-ferry-l-objectif-de-neutralite-climatique-fait-consensus-parmi-les-candidats-a-la-presidentielle-2027-mais-ils-divergent-sur-les-priorites-les-moyens-et-la-strategie-pour-l-atteindre_6821145_3232.html",
+   "date": "2026-12-12T09:00:21.000Z"
+  },
+  {
+   "cat": "Environnement et sciences",
+   "src": "Le Monde",
+   "title": "Sophie Adenot raconte au « Monde » ce qui lui a donné envie de devenir astronaute",
+   "link": "https://www.lemonde.fr/videos/video/2026/12/12/sophie-adenot-raconte-au-monde-ce-qui-lui-a-donne-envie-de-devenir-astronaute_6821144_1669088.html",
+   "date": "2026-12-12T09:00:12.000Z"
+  },
+  {
+   "cat": "Environnement et sciences",
+   "src": "Le Monde",
+   "title": "Seize à la suite, l’énigme maths du « Monde » nᵒ 123",
+   "link": "https://www.lemonde.fr/sciences/article/2026/12/12/seize-a-la-suite-l-enigme-maths-du-monde-n-123_6821143_1650684.html",
+   "date": "2026-12-12T09:00:02.000Z"
+  },
+  {
+   "cat": "Environnement et sciences",
+   "src": "Le Monde",
+   "title": "« La santé des femmes est un sujet transversal, qui mérite une stratégie interministérielle, pilotée au plus haut niveau de l’Etat »",
+   "link": "https://www.lemonde.fr/idees/article/2026/12/12/la-sante-des-femmes-est-un-sujet-transversal-qui-merite-une-strategie-interministerielle-pilotee-au-plus-haut-niveau-de-l-etat_6821139_3232.html",
+   "date": "2026-12-12T08:00:11.000Z"
+  },
+  {
+   "cat": "Économie",
+   "src": "BBC",
+   "title": "Lego owner set to take over UK theme park giant",
+   "link": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-12T07:25:38.000Z"
+  },
+  {
+   "cat": "Technologie",
    "src": "Le Monde",
    "title": "Vétuste et surchargé, le réseau électrique britannique peine à alimenter les centres de données",
    "link": "https://www.lemonde.fr/economie/article/2026/12/12/vetuste-et-surcharge-le-reseau-electrique-britannique-peine-a-alimenter-les-centres-de-donnees_6821127_3234.html",
    "date": "2026-12-12T06:00:11.000Z"
   },
   {
-   "cat": "À la une",
-   "src": "BBC",
-   "title": "Burnham insists 10-year-plan will show he can face up to decisions",
-   "link": "https://www.bbc.co.uk/news/articles/cm5y1zypdy9no?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-12T06:00:06.000Z"
-  },
-  {
-   "cat": "À la une",
-   "src": "Le Monde",
-   "title": "Boxe : Anthony Joshua bat Tyson Fury aux points, au terme d’une « bataille d’Angleterre » sans étincelle",
-   "link": "https://www.lemonde.fr/sport/article/2026/12/12/boxe-anthony-joshua-bat-tyson-fury-aux-points-au-terme-d-une-bataille-d-angleterre-sans-etincelle_6821126_3242.html",
-   "date": "2026-12-12T05:48:14.000Z"
-  },
-  {
-   "cat": "International",
+   "cat": "Technologie",
    "src": "Le Monde",
    "title": "L’Europe du Nord met un coup de frein sur les data centers",
    "link": "https://www.lemonde.fr/economie/article/2026/12/12/l-europe-du-nord-met-un-coup-de-frein-sur-les-data-centers_6821125_3234.html",
-   "date": "2026-12-12T05:30:24.000Z"
-  },
-  {
-   "cat": "Économie",
-   "src": "Le Monde",
-   "title": "Banques en ligne, l’âge de la maturité",
-   "link": "https://www.lemonde.fr/argent/article/2026/12/12/banques-en-ligne-l-age-de-la-maturite_6821124_1657007.html",
-   "date": "2026-12-12T05:30:11.000Z"
-  },
-  {
-   "cat": "Culture et société",
-   "src": "Le Monde",
-   "title": "Kinji Fukasaku, inventeur et grand maître d’une nouvelle approche du film de yakuza, dans un coffret DVD et Blu-ray à offrir pour Noël",
-   "link": "https://www.lemonde.fr/culture/article/2026/12/12/kinji-fukasaku-inventeur-et-grand-maitre-d-une-nouvelle-approche-du-film-de-yakuza-dans-un-coffret-dvd-et-blu-ray-a-offrir-pour-noel_6821122_3246.html",
-   "date": "2026-12-12T05:30:07.000Z"
-  },
-  {
-   "cat": "France",
-   "src": "Le Monde",
-   "title": "Présidentielle 2027 : David Lisnard, un vieux routier du libéralisme décomplexé sous le costume de l’homme neuf",
-   "link": "https://www.lemonde.fr/politique/article/2026/12/12/presidentielle-2027-david-lisnard-un-vieux-routier-du-liberalisme-decomplexe-sous-le-costume-de-l-homme-neuf_6821123_823448.html",
-   "date": "2026-12-12T05:30:06.000Z"
+   "date": "2026-12-12T05:30:17.000Z"
   },
   {
    "cat": "Technologie",
@@ -79,242 +464,18 @@
    "date": "2026-12-12T05:14:47.000Z"
   },
   {
-   "cat": "Économie",
-   "src": "Le Monde",
-   "title": "Mobilité bancaire : une nouvelle façon de changer de banque, sans la quitter",
-   "link": "https://www.lemonde.fr/argent/article/2026/12/12/mobilite-bancaire-une-nouvelle-facon-de-changer-de-banque-sans-la-quitter_6821120_1657007.html",
-   "date": "2026-12-12T05:00:59.000Z"
-  },
-  {
-   "cat": "Culture et société",
-   "src": "Le Monde",
-   "title": "« Le racisme n’a pas tant évolué, mais il est devenu délibéré » : comment la parole raciste s’est banalisée en France",
-   "link": "https://www.lemonde.fr/comprendre-en-3-minutes/video/2026/12/12/le-racisme-n-a-pas-tant-evolue-mais-il-est-devenu-delibere-comment-la-parole-raciste-s-est-banalisee-en-france_6821119_6176282.html",
-   "date": "2026-12-12T05:00:55.000Z"
-  },
-  {
-   "cat": "International",
-   "src": "Le Monde",
-   "title": "Carles Puigdemont, le retour en Catalogne d’un indépendantiste en quête de revanche",
-   "link": "https://www.lemonde.fr/m-le-mag/article/2026/12/12/carles-puigdemont-le-retour-en-catalogne-d-un-independantiste-en-quete-de-revanche_6821118_4500055.html",
-   "date": "2026-12-12T05:00:40.000Z"
-  },
-  {
-   "cat": "Culture et société",
-   "src": "Le Monde",
-   "title": "Pegah Ahangarani, réalisatrice de « Viendra la révolution » : « Le peuple iranien est historiquement un peuple qui se relève toujours »",
-   "link": "https://www.lemonde.fr/culture/article/2026/12/12/pegah-ahangarani-realisatrice-de-viendra-la-revolution-le-peuple-iranien-est-historiquement-un-peuple-qui-se-releve-toujours_6821117_3246.html",
-   "date": "2026-12-12T05:00:38.000Z"
-  },
-  {
-   "cat": "Économie",
-   "src": "Le Monde",
-   "title": "L’IA et le rapt du futur : comment les géants de la tech imposent au monde leur vision de l’avenir",
-   "link": "https://www.lemonde.fr/idees/article/2026/12/12/l-ia-et-le-rapt-du-futur-comment-les-geants-de-la-tech-imposent-au-monde-leur-vision-de-l-avenir_6821116_3232.html",
-   "date": "2026-12-12T05:00:36.000Z"
-  },
-  {
-   "cat": "Culture et société",
-   "src": "Le Monde",
-   "title": "« Sublimer l’étoffe » au Musée de Fourvière : artistes et créateurs de mode face au sacré",
-   "link": "https://www.lemonde.fr/le-monde-des-religions/article/2026/12/12/sublimer-l-etoffe-au-musee-de-fourviere-artistes-et-createurs-de-mode-face-au-sacre_6821115_6038514.html",
-   "date": "2026-12-12T05:00:35.000Z"
-  },
-  {
-   "cat": "France",
-   "src": "Le Monde",
-   "title": "Pourquoi la Ville de Paris n’en finit pas avec le scandale des violences dans le périscolaire",
-   "link": "https://www.lemonde.fr/societe/article/2026/12/12/pourquoi-la-ville-de-paris-n-en-finit-pas-avec-le-scandale-des-violences-dans-le-periscolaire_6821114_3224.html",
-   "date": "2026-12-12T05:00:33.000Z"
-  },
-  {
-   "cat": "International",
+   "cat": "Technologie",
    "src": "Le Monde",
    "title": "L’affaire Nvidia-Megaspeed ralentit l’essor des data centers en Asie du sud-Est",
    "link": "https://www.lemonde.fr/economie/article/2026/12/12/l-affaire-nvidia-megaspeed-ralentit-l-essor-des-data-centers-en-asie-du-sud-est_6821113_3234.html",
    "date": "2026-12-12T05:00:30.000Z"
   },
   {
-   "cat": "Culture et société",
-   "src": "Le Monde",
-   "title": "Le nutritionnisme, cette obsession pour l’optimisation alimentaire : « Le moindre écart me donnait le sentiment d’avoir échoué »",
-   "link": "https://www.lemonde.fr/m-perso/article/2026/12/12/le-nutritionnisme-cette-obsession-pour-l-optimisation-alimentaire-le-moindre-ecart-me-donnait-le-sentiment-d-avoir-echoue_6821112_4497916.html",
-   "date": "2026-12-12T05:00:16.000Z"
-  },
-  {
-   "cat": "Culture et société",
-   "src": "Le Monde",
-   "title": "Dans les écoles d’architecture, deux mois de mobilisation inédite : « Ce que les étudiants ont perdu en connaissance du dessin, ils l’ont gagné en expérience politique »",
-   "link": "https://www.lemonde.fr/campus/article/2026/12/12/dans-les-ecoles-d-architecture-deux-mois-de-mobilisation-inedite-ce-que-les-etudiants-ont-perdu-en-connaissance-du-dessin-ils-l-ont-gagne-en-experience-politique_6821111_4401467.html",
-   "date": "2026-12-12T05:00:14.000Z"
-  },
-  {
-   "cat": "International",
+   "cat": "Environnement et sciences",
    "src": "Le Monde",
    "title": "Epidémie de rougeole aux Etats-Unis : chez les amish, les ravages du virus et des antivax",
    "link": "https://www.lemonde.fr/m-le-mag/article/2026/12/12/epidemie-de-rougeole-aux-etats-unis-chez-les-amish-les-ravages-du-virus-et-des-antivax_6821110_4500055.html",
-   "date": "2026-12-12T05:00:13.000Z"
-  },
-  {
-   "cat": "À la une",
-   "src": "Le Monde",
-   "title": "Boston s’adjuge la NBA Cup face aux Spurs, nouveau revers en finale pour Victor Wembanyama",
-   "link": "https://www.lemonde.fr/sport/article/2026/12/12/boston-s-adjuge-la-nba-cup-face-aux-spurs-nouveau-revers-en-finale-pour-victor-wembanyama_6821109_3242.html",
-   "date": "2026-12-12T04:52:03.000Z"
-  },
-  {
-   "cat": "À la une",
-   "src": "BBC",
-   "title": "Joshua outpoints Fury as anticlimactic showdown ends in jeers",
-   "link": "https://www.bbc.co.uk/sport/boxing/articles/cry86e9jv18wo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-12T04:32:38.000Z"
-  },
-  {
-   "cat": "À la une",
-   "src": "Le Monde",
-   "title": "Le déclin du nombre d’insectes volants se poursuit, selon le projet de sciences participatives Bug Matters",
-   "link": "https://www.lemonde.fr/planete/article/2026/12/12/le-declin-du-nombre-d-insectes-volants-se-poursuit-selon-le-projet-de-sciences-participatives-bug-matters_6821107_3244.html",
-   "date": "2026-12-12T04:30:25.000Z"
-  },
-  {
-   "cat": "International",
-   "src": "Le Monde",
-   "title": "Guerre en Ukraine : A Zaporijia, où le bourdonnement mortel des drones va croissant, « on comprend à quel point les Russes veulent nous détruire »",
-   "link": "https://www.lemonde.fr/international/article/2026/12/12/guerre-en-ukraine-a-zaporijia-ou-le-bourdonnement-mortel-des-drones-va-croissant-on-comprend-a-quel-point-les-russes-veulent-nous-detruire_6821106_3210.html",
-   "date": "2026-12-12T04:30:11.000Z"
-  },
-  {
-   "cat": "Culture et société",
-   "src": "Le Monde",
-   "title": "Nos choix de podcasts : des voix étranges, des mères et des histoires pour grands et petits, la magie Goya…",
-   "link": "https://www.lemonde.fr/culture/article/2026/12/12/nos-choix-de-podcasts-des-voix-etranges-des-meres-et-des-histoires-pour-grands-et-petits-la-magie-goya_6821105_3246.html",
-   "date": "2026-12-12T04:30:10.000Z"
-  },
-  {
-   "cat": "Technologie",
-   "src": "Le Monde",
-   "title": "Ils ont peur de l’IA mais sont prêts à s’y former : le rapport de plus en plus ambivalent des jeunes à cette technologie",
-   "link": "https://www.lemonde.fr/idees/article/2026/12/12/ils-ont-peur-de-l-ia-mais-sont-prets-a-s-y-former-le-rapport-de-plus-en-plus-ambivalent-des-jeunes-a-cette-technologie_6821104_3232.html",
-   "date": "2026-12-12T04:30:08.000Z"
-  },
-  {
-   "cat": "À la une",
-   "src": "Le Monde",
-   "title": "Meurtre de Valentin à Nîmes : comment l’extrême droite tente de récupérer l’émotion causée par le drame",
-   "link": "https://www.lemonde.fr/societe/article/2026/12/12/meurtre-de-valentin-a-nimes-comment-l-extreme-droite-tente-de-recuperer-l-emotion-causee-par-le-drame_6821071_3224.html",
-   "date": "2026-12-12T04:15:10.000Z"
-  },
-  {
-   "cat": "France",
-   "src": "Le Monde",
-   "title": "Présidentielle 2027 : la jeunesse lycéenne peut-elle peser sur le scrutin ?",
-   "link": "https://www.lemonde.fr/podcasts/article/2026/12/12/presidentielle-2027-la-jeunesse-lyceenne-peut-elle-peser-sur-le-scrutin_6821042_5463015.html",
-   "date": "2026-12-12T04:00:37.000Z"
-  },
-  {
-   "cat": "À la une",
-   "src": "Le Monde",
-   "title": "Donald Trump se félicite du « merveilleux cadeau » de Vladimir Poutine : une trêve de quelques jours en Ukraine aux contours incertains",
-   "link": "https://www.lemonde.fr/international/article/2026/12/12/donald-trump-se-felicite-du-merveilleux-cadeau-de-vladimir-poutine-une-treve-de-quelques-jours-en-ukraine-aux-contours-incertains_6821041_3210.html",
-   "date": "2026-12-12T04:00:33.000Z"
-  },
-  {
-   "cat": "À la une",
-   "src": "Le Monde",
-   "title": "Sur les pentes du Garlaban, la Provence chante Pagnol",
-   "link": "https://www.lemonde.fr/m-styles/article/2026/12/12/sur-les-pentes-du-garlaban-la-provence-chante-pagnol_6821039_4497319.html",
-   "date": "2026-12-12T04:00:18.000Z"
-  },
-  {
-   "cat": "À la une",
-   "src": "Le Monde",
-   "title": "Budget 2027 : Sébastien Lecornu évite la censure et continue son pas de deux avec le RN",
-   "link": "https://www.lemonde.fr/politique/article/2026/12/12/budget-2027-sebastien-lecornu-evite-la-censure-et-continue-son-pas-de-deux-avec-le-rn_6821038_823448.html",
-   "date": "2026-12-12T04:00:10.000Z"
-  },
-  {
-   "cat": "International",
-   "src": "BBC",
-   "title": "Senate passes funding bill to avert US government shutdown",
-   "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-12T03:54:14.000Z"
-  },
-  {
-   "cat": "Technologie",
-   "src": "Le Monde",
-   "title": "Cyberattaques et IA : Donald Trump ordonne un audit des risques sur les systèmes fédéraux américains",
-   "link": "https://www.lemonde.fr/international/article/2026/12/12/cyberattaques-et-ia-donald-trump-ordonne-un-audit-des-risques-sur-les-systemes-federaux-americains_6821005_3210.html",
-   "date": "2026-12-12T03:16:38.000Z"
-  },
-  {
-   "cat": "À la une",
-   "src": "BBC",
-   "title": "Burnham releases list of 54 events showing dealings with Manchester City",
-   "link": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-12T03:07:50.000Z"
-  },
-  {
-   "cat": "France",
-   "src": "Le Monde",
-   "title": "Aux Etats-Unis, le shutdown évité de justesse avant Noël avec l’adoption au Sénat d’un budget provisoire",
-   "link": "https://www.lemonde.fr/international/article/2026/12/12/aux-etats-unis-le-shutdown-evite-de-justesse-avant-noel-avec-l-adoption-au-senat-d-un-budget-provisoire_6820972_3210.html",
-   "date": "2026-12-12T02:43:12.000Z"
-  },
-  {
-   "cat": "Économie",
-   "src": "Le Monde",
-   "title": "Les Etats-Unis durcissent les règles d’exportation sur l’informatique quantique pour protéger la sécurité nationale",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/12/les-etats-unis-durcissent-les-regles-d-exportation-sur-l-informatique-quantique-pour-proteger-la-securite-nationale_6820939_3234.html",
-   "date": "2026-12-12T02:03:44.000Z"
-  },
-  {
-   "cat": "International",
-   "src": "BBC",
-   "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-   "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-12T01:25:30.000Z"
-  },
-  {
-   "cat": "À la une",
-   "src": "BBC",
-   "title": "Temperatures could reach 17C as exceptionally mild weather heads for the UK",
-   "link": "https://www.bbc.co.uk/weather/articles/c8g46w9rrr04o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-12T01:03:27.000Z"
-  },
-  {
-   "cat": "Culture et société",
-   "src": "Le Monde",
-   "title": "La Britannique Ethel Caterham, doyenne de l’humanité, est morte à l’âge de 117 ans",
-   "link": "https://www.lemonde.fr/disparitions/article/2026/12/12/la-britannique-ethel-caterham-doyenne-de-l-humanite-est-morte-a-l-age-de-117-ans_6820907_3382.html",
-   "date": "2026-12-12T00:44:40.000Z"
-  },
-  {
-   "cat": "À la une",
-   "src": "BBC",
-   "title": "Ryanair reports data breach, affecting half a million passengers",
-   "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-12T00:28:04.000Z"
-  },
-  {
-   "cat": "À la une",
-   "src": "BBC",
-   "title": "Outdated 'no water' advice for surgery patients scrapped by NHS",
-   "link": "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-12T00:11:39.000Z"
-  },
-  {
-   "cat": "À la une",
-   "src": "Le Monde",
-   "title": "Etats-Unis : un tireur a fait un mort et un blessé au centre islamique de Milwaukee",
-   "link": "https://www.lemonde.fr/international/article/2026/12/12/etats-unis-deux-morts-et-un-blesse-dans-une-fusillade-au-centre-islamique-de-milwaukee_6820807_3210.html",
-   "date": "2026-12-11T23:23:28.000Z"
-  },
-  {
-   "cat": "International",
-   "src": "BBC",
-   "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-   "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-11T22:21:56.000Z"
+   "date": "2026-12-12T05:00:09.000Z"
   },
   {
    "cat": "Économie",
@@ -324,53 +485,11 @@
    "date": "2026-12-11T21:49:15.000Z"
   },
   {
-   "cat": "France",
-   "src": "Le Monde",
-   "title": "Prêt à taux zéro, investissement locatif… Sébastien Lecornu annonce des mesures surprises sur le logement dans le budget 2027",
-   "link": "https://www.lemonde.fr/societe/article/2026/12/11/pret-a-taux-zero-investissement-locatif-sebastien-lecornu-annonce-des-mesures-surprises-sur-le-logement-dans-le-budget-2027_6820775_3224.html",
-   "date": "2026-12-11T21:33:45.000Z"
-  },
-  {
-   "cat": "International",
+   "cat": "Technologie",
    "src": "BBC",
    "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
    "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-11T20:56:01.000Z"
-  },
-  {
-   "cat": "France",
-   "src": "Le Monde",
-   "title": "Budget 2027 : le gouvernement évite la censure grâce à un compromis sur l’abattement fiscal des retraités",
-   "link": "https://www.lemonde.fr/politique/article/2026/12/11/budget-2027-le-gouvernement-evite-la-censure-grace-a-un-compromis-sur-l-abattement-fiscal-des-retraites_6820774_823448.html",
-   "date": "2026-12-11T20:30:48.000Z"
-  },
-  {
-   "cat": "Économie",
-   "src": "Le Monde",
-   "title": "La célèbre estampe « La Grande Vague » de Hokusai vendue 2,7 millions d’euros aux enchères à Paris",
-   "link": "https://www.lemonde.fr/culture/article/2026/12/11/la-celebre-estampe-la-grande-vague-de-hokusai-vendue-2-7-millions-d-euros-aux-encheres-a-paris_6820772_3246.html",
-   "date": "2026-12-11T19:57:19.000Z"
-  },
-  {
-   "cat": "À la une",
-   "src": "BBC",
-   "title": "Who is 'ethical hacker' behind apparent passport details leak?",
-   "link": "https://www.bbc.co.uk/news/videos/cr15eyep7l25o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-11T18:21:46.000Z"
-  },
-  {
-   "cat": "Environnement et sciences",
-   "src": "Le Monde",
-   "title": "A Abou Dhabi, la Conférence des Nations unies sur l’eau s’achève sur quelques notes d’espoir : « On sent que ça se structure »",
-   "link": "https://www.lemonde.fr/planete/article/2026/12/11/a-abou-dhabi-la-conference-des-nations-unies-sur-l-eau-s-acheve-sur-quelques-notes-d-espoir-on-sent-que-ca-se-structure_6820758_3244.html",
-   "date": "2026-12-11T18:00:20.000Z"
-  },
-  {
-   "cat": "International",
-   "src": "BBC",
-   "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-   "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-11T17:03:26.000Z"
   },
   {
    "cat": "Technologie",
@@ -387,13 +506,6 @@
    "date": "2026-12-11T16:02:35.000Z"
   },
   {
-   "cat": "International",
-   "src": "BBC",
-   "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
-   "link": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-11T15:11:21.000Z"
-  },
-  {
    "cat": "Économie",
    "src": "BBC",
    "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
@@ -406,13 +518,6 @@
    "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
    "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-11T13:47:05.000Z"
-  },
-  {
-   "cat": "Environnement et sciences",
-   "src": "Le Monde",
-   "title": "En Bretagne, la contamination d’écoles au radon pousse parents et personnel éducatif à demander des comptes",
-   "link": "https://www.lemonde.fr/planete/article/2026/12/11/en-bretagne-la-contamination-d-ecoles-au-radon-pousse-parents-et-personnel-educatif-a-demander-des-comptes_6820701_3244.html",
-   "date": "2026-12-11T12:00:09.000Z"
   },
   {
    "cat": "International",
@@ -429,14 +534,7 @@
    "date": "2026-12-11T11:48:18.000Z"
   },
   {
-   "cat": "International",
-   "src": "BBC",
-   "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-   "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-11T11:40:39.000Z"
-  },
-  {
-   "cat": "Économie",
+   "cat": "Technologie",
    "src": "BBC",
    "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
    "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
@@ -448,13 +546,6 @@
    "title": "« L’égalité d’accès au dépistage du cancer du sein ne doit pas se confondre avec l’uniformité »",
    "link": "https://www.lemonde.fr/sciences/article/2026/12/11/l-egalite-d-acces-au-depistage-du-cancer-du-sein-ne-doit-pas-se-confondre-avec-l-uniformite_6820694_1650684.html",
    "date": "2026-12-11T10:30:28.000Z"
-  },
-  {
-   "cat": "Environnement et sciences",
-   "src": "Le Monde",
-   "title": "Punch, le macaque abandonné à la naissance et devenu star d’Internet, est mort dans son zoo au Japon",
-   "link": "https://www.lemonde.fr/planete/article/2026/12/11/punch-le-macaque-abandonne-a-la-naissance-et-devenu-star-d-internet-est-mort-dans-son-zoo-au-japon_6820688_3244.html",
-   "date": "2026-12-11T10:10:49.000Z"
   },
   {
    "cat": "Économie",
@@ -513,13 +604,6 @@
    "date": "2026-12-10T20:13:00.000Z"
   },
   {
-   "cat": "Environnement et sciences",
-   "src": "Le Monde",
-   "title": "Douze idées de cadeaux de Noël scientifiques à offrir ou à s’offrir",
-   "link": "https://www.lemonde.fr/sciences/article/2026/12/10/douze-idees-de-cadeaux-de-noel-scientifiques-a-offrir-ou-a-s-offrir_6820384_1650684.html",
-   "date": "2026-12-10T19:00:03.000Z"
-  },
-  {
    "cat": "International",
    "src": "The Guardian",
    "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
@@ -534,20 +618,6 @@
    "date": "2026-12-10T12:00:27.000Z"
   },
   {
-   "cat": "Environnement et sciences",
-   "src": "Le Monde",
-   "title": "« Insuline. La rançon d’un miracle », la saga d’une hormone vitale en BD",
-   "link": "https://www.lemonde.fr/sciences/article/2026/12/10/insuline-la-rancon-d-un-miracle-la-saga-d-une-hormone-vitale-en-bd_6820307_1650684.html",
-   "date": "2026-12-10T10:30:08.000Z"
-  },
-  {
-   "cat": "International",
-   "src": "The Guardian",
-   "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
-   "link": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
-   "date": "2026-12-10T06:00:20.000Z"
-  },
-  {
    "cat": "International",
    "src": "The Guardian",
    "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
@@ -555,25 +625,11 @@
    "date": "2026-12-10T06:00:20.000Z"
   },
   {
-   "cat": "Environnement et sciences",
-   "src": "Le Monde",
-   "title": "Quand les petits semblent dire aux grands « faites-nous de la place » : ces correspondances étonnantes entre les mouvements sociaux et la physique des alliages métalliques",
-   "link": "https://www.lemonde.fr/sciences/article/2026/12/09/entre-les-mouvements-sociaux-et-la-physique-des-alliages-metalliques-des-correspondances-inedites_6819773_1650684.html",
-   "date": "2026-12-09T10:30:06.000Z"
-  },
-  {
-   "cat": "Environnement et sciences",
-   "src": "Le Monde",
-   "title": "Lorsque les animaux font de l’humour : notre sélection des plus belles photos en finale du prix Nikon",
-   "link": "https://www.lemonde.fr/sciences/article/2026/12/09/lorsque-les-animaux-font-de-l-humour-notre-selection-des-plus-belles-photos-en-finale-du-prix-nikon_6819769_1650684.html",
-   "date": "2026-12-09T10:00:04.000Z"
-  },
-  {
-   "cat": "Environnement et sciences",
-   "src": "Le Monde",
-   "title": "Lutte contre l’infertilité : la France est en retard, estime le CESE, qui évoque un « problème de société global »",
-   "link": "https://www.lemonde.fr/sciences/article/2026/12/09/lutte-conte-l-infertilite-la-france-est-en-retard-estime-le-cese-qui-evoque-un-probleme-de-societe-global_6819747_1650684.html",
-   "date": "2026-12-09T06:49:57.000Z"
+   "cat": "International",
+   "src": "The Guardian",
+   "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
+   "link": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
+   "date": "2026-12-10T06:00:20.000Z"
   }
  ]
 }
