@@ -1,173 +1,558 @@
 {
- "updated": "2026-12-18T05:28:07.928Z",
+ "updated": "2026-12-19T05:20:58.152Z",
  "items": [
+  {
+   "cat": "International",
+   "src": "BBC",
+   "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+   "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-19T05:13:33.000Z"
+  },
+  {
+   "cat": "France",
+   "src": "Le Monde",
+   "title": "Dominique Méda : « A droite, la compétition est engagée pour savoir qui amputera le plus les ressources de la Sécurité sociale »",
+   "link": "https://www.lemonde.fr/idees/article/2026/12/19/dominique-meda-a-droite-la-competition-est-engagee-pour-savoir-qui-amputera-le-plus-les-ressources-de-la-securite-sociale_6823354_3232.html",
+   "date": "2026-12-19T05:00:43.000Z"
+  },
   {
    "cat": "Économie",
    "src": "Le Monde",
-   "title": "Epargne non réclamée : quand les banques oublient de prévenir leurs clients",
-   "link": "https://www.lemonde.fr/argent/article/2026/12/18/epargne-non-reclamee-quand-les-banques-oublient-de-prevenir-leurs-clients_6822769_1657007.html",
-   "date": "2026-12-18T05:00:34.000Z"
+   "title": "Le régime matrimonial est-il vraiment pour la vie ?",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/19/le-regime-matrimonial-est-il-vraiment-pour-la-vie_6823355_3234.html",
+   "date": "2026-12-19T05:00:43.000Z"
   },
   {
-   "cat": "Culture et société",
+   "cat": "France",
    "src": "Le Monde",
-   "title": "Contes, concerts, gastronomie, féeries : six châteaux à visiter pendant les fêtes",
-   "link": "https://www.lemonde.fr/culture/article/2026/12/18/contes-concerts-gastronomie-feeries-six-chateaux-a-visiter-pendant-les-fetes_6822768_3246.html",
-   "date": "2026-12-18T05:00:30.000Z"
+   "title": "Présidentielle 2027 : pourquoi les outre-mer sont-ils au cœur de la campagne ? Comprendre en trois minutes",
+   "link": "https://www.lemonde.fr/comprendre-en-3-minutes/video/2026/12/19/presidentielle-2027-pourquoi-les-outre-mer-sont-ils-au-c-ur-de-la-campagne-comprendre-en-trois-minutes_6823353_6176282.html",
+   "date": "2026-12-19T05:00:32.000Z"
   },
   {
-   "cat": "Culture et société",
+   "cat": "À la une",
    "src": "Le Monde",
-   "title": "Et si l’on assumait la maternité joyeuse ?",
-   "link": "https://www.lemonde.fr/intimites/article/2026/12/18/et-si-l-on-assumait-la-maternite-joyeuse_6822767_6190330.html",
-   "date": "2026-12-18T05:00:27.000Z"
+   "title": "Entre la France et Israël, l’amorce d’un dégel diplomatique",
+   "link": "https://www.lemonde.fr/international/article/2026/12/19/entre-la-france-et-israel-l-amorce-d-un-degel-diplomatique_6823352_3210.html",
+   "date": "2026-12-19T05:00:29.000Z"
   },
   {
-   "cat": "Culture et société",
+   "cat": "Environnement et sciences",
    "src": "Le Monde",
-   "title": "Ben et son art des mots à la Cité internationale de la langue française à Villers-Cotterêts",
-   "link": "https://www.lemonde.fr/culture/article/2026/12/18/ben-et-son-art-des-mots-a-la-cite-internationale-de-la-langue-francaise-a-villers-cotterets_6822766_3246.html",
-   "date": "2026-12-18T05:00:24.000Z"
+   "title": "Climat, biodiversité : six livres conseillés par les invités de « Chaleur humaine »",
+   "link": "https://www.lemonde.fr/planete/article/2026/12/19/climat-biodiversite-six-livres-conseilles-par-les-invites-de-chaleur-humaine_6823350_3244.html",
+   "date": "2026-12-19T05:00:17.000Z"
   },
   {
-   "cat": "Culture et société",
+   "cat": "France",
    "src": "Le Monde",
-   "title": "« J’ai un peu lâché, mais pas complètement » : dans le Limousin, une ferme offre aux paysans épuisés une journée de répit",
-   "link": "https://www.lemonde.fr/m-perso/article/2026/12/18/j-ai-un-peu-lache-mais-pas-completement-dans-le-limousin-une-ferme-offre-aux-paysans-epuises-une-journee-de-repit_6822765_4497916.html",
-   "date": "2026-12-18T05:00:19.000Z"
+   "title": "Céline Braconnier, politiste : « Le vote à 16 ans ne doit pas être soupçonné d’être la réforme d’un camp »",
+   "link": "https://www.lemonde.fr/idees/article/2026/12/19/celine-braconnier-politiste-le-vote-a-16-ans-ne-doit-pas-etre-soupconne-d-etre-la-reforme-d-un-camp_6823348_3232.html",
+   "date": "2026-12-19T05:00:13.000Z"
+  },
+  {
+   "cat": "Économie",
+   "src": "Le Monde",
+   "title": "Dans les télécoms, la France perd la main sur des infrastructures critiques, comme les câbles sous-marins et l’Internet par satellite",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/19/dans-les-telecoms-la-france-perd-la-main-sur-des-infrastructures-critiques-comme-les-cables-sous-marins-et-l-internet-par-satellite_6823349_3234.html",
+   "date": "2026-12-19T05:00:13.000Z"
+  },
+  {
+   "cat": "À la une",
+   "src": "Le Monde",
+   "title": "A Créteil, un troisième procès en un an et la fin d’un calvaire pour Milly, victime d’un viol en réunion",
+   "link": "https://www.lemonde.fr/societe/article/2026/12/19/a-creteil-un-troisieme-proces-en-un-an-et-la-fin-d-un-calvaire-pour-milly-victime-d-un-viol-en-reunion_6823316_3224.html",
+   "date": "2026-12-19T04:45:05.000Z"
   },
   {
    "cat": "International",
    "src": "Le Monde",
-   "title": "Scandale Nvidia : face aux questions pressantes des sénateurs américains, les contre-feux du secrétaire au commerce, Howard Lutnick",
-   "link": "https://www.lemonde.fr/international/article/2026/12/18/scandale-nvidia-face-aux-questions-pressantes-des-senateurs-americains-les-contre-feux-du-secretaire-au-commerce-howard-lutnick_6822764_3210.html",
-   "date": "2026-12-18T05:00:17.000Z"
+   "title": "L’administration Trump approuve la vente d’armes à Israël pour près de 7 milliards de dollars",
+   "link": "https://www.lemonde.fr/international/article/2026/12/19/l-administration-trump-approuve-la-vente-d-armes-a-israel-pour-pres-de-7-milliards-de-dollars_6823315_3210.html",
+   "date": "2026-12-19T04:42:19.000Z"
   },
   {
-   "cat": "Économie",
+   "cat": "International",
    "src": "Le Monde",
-   "title": "En France, l’Immobilier neuf mis à terre par la hausse des taux d’intérêt, l’ancien résiste",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/18/en-france-l-immobilier-neuf-mis-a-terre-par-la-hausse-des-taux-d-interet-l-ancien-resiste_6822763_3234.html",
-   "date": "2026-12-18T05:00:13.000Z"
+   "title": "Le Rwanda va accueillir des migrants expulsés d’Europe : « L’idée est de leur montrer qu’emprunter ces routes dangereuses ne sert plus à rien »",
+   "link": "https://www.lemonde.fr/afrique/article/2026/12/19/le-rwanda-va-accueillir-des-migrants-expulses-d-europe-l-idee-est-de-leur-montrer-qu-emprunter-ces-routes-dangereuses-ne-sert-plus-a-rien_6823284_3212.html",
+   "date": "2026-12-19T04:30:11.000Z"
   },
   {
    "cat": "France",
    "src": "Le Monde",
-   "title": "EN DIRECT, présidentielle 2027 : comment le RN est-il perçu à quatre mois de l’élection ? Découvrez les résultats de l’étude du « Monde » et posez vos questions",
-   "link": "https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-comment-le-rn-est-il-percu-a-quatre-mois-de-l-election-decouvrez-les-resultats-de-l-etude-du-monde-et-posez-vos-questions_6822762_823448.html",
-   "date": "2026-12-18T04:51:20.000Z"
+   "title": "Budget 2027 : la grande « désertion » des députés macronistes pendant les débats à l’Assemblée",
+   "link": "https://www.lemonde.fr/politique/article/2026/12/19/budget-2027-la-grande-desertion-des-deputes-macronistes-pendant-les-debats-a-l-assemblee_6823283_823448.html",
+   "date": "2026-12-19T04:30:10.000Z"
   },
   {
    "cat": "À la une",
    "src": "Le Monde",
-   "title": "Amazon lance la livraison de produits frais en Ile-de-France et met fin à son partenariat avec Monoprix",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/18/amazon-lance-la-livraison-de-produits-frais-en-ile-de-france-et-met-fin-a-son-partenariat-avec-monoprix_6822761_3234.html",
-   "date": "2026-12-18T04:39:38.000Z"
+   "title": "Pourfendeur des normes, défenseur de l’ordre, populiste « intermittent » : de quel libéralisme David Lisnard est-il le nom ?",
+   "link": "https://www.lemonde.fr/politique/article/2026/12/19/pourfendeur-des-normes-defenseur-de-l-ordre-populiste-intermittent-de-quel-liberalisme-david-lisnard-est-il-le-nom_6823282_823448.html",
+   "date": "2026-12-19T04:30:08.000Z"
+  },
+  {
+   "cat": "À la une",
+   "src": "BBC",
+   "title": "Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'",
+   "link": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-19T04:28:08.000Z"
+  },
+  {
+   "cat": "À la une",
+   "src": "Le Monde",
+   "title": "Budget 2027 : Sébastien Lecornu survit à la censure et fait adopter les textes grâce à la bienveillance du RN",
+   "link": "https://www.lemonde.fr/politique/article/2026/12/19/budget-2027-sebastien-lecornu-survit-a-la-censure-et-fait-adopter-les-textes-grace-a-la-bienveillance-du-rn_6823252_823448.html",
+   "date": "2026-12-19T04:00:20.000Z"
+  },
+  {
+   "cat": "France",
+   "src": "Le Monde",
+   "title": "Y aura-t-il de la haine à Noël ? Quand la présidentielle met en péril nos relations familiales et amicales",
+   "link": "https://www.lemonde.fr/m-le-mag/article/2026/12/19/y-aura-t-il-de-la-haine-a-noel-quand-la-presidentielle-met-en-peril-nos-relations-familiales-et-amicales_6823251_4500055.html",
+   "date": "2026-12-19T04:00:17.000Z"
+  },
+  {
+   "cat": "France",
+   "src": "Le Monde",
+   "title": "« Dès le début du mouvement social, il y a eu des policiers en garde à vue, des défèrements » : le patron de l’IGPN défend la « police des polices »",
+   "link": "https://www.lemonde.fr/societe/article/2026/12/19/des-le-debut-du-mouvement-social-il-y-a-eu-des-policiers-en-garde-a-vue-des-deferements-le-patron-de-l-igpn-defend-la-police-des-polices_6823250_3224.html",
+   "date": "2026-12-19T04:00:05.000Z"
   },
   {
    "cat": "Culture et société",
    "src": "Le Monde",
-   "title": "Les beaux livres d’illustration, BD et mangas sélectionnés par « Le Monde des livres » pour Noël : Sempé, Masereel, Morris…",
-   "link": "https://www.lemonde.fr/culture/article/2026/12/18/les-beaux-livres-d-illustration-bd-et-mangas-selectionnes-par-le-monde-des-livres-pour-noel-sempe-masereel-morris_6822760_3246.html",
-   "date": "2026-12-18T04:35:25.000Z"
+   "title": "La mort du chanteur William Sheller, maître du conditionnel et du vouvoiement",
+   "link": "https://www.lemonde.fr/disparitions/article/2026/12/19/la-mort-du-chanteur-william-sheller-maitre-du-conditionnel-et-du-vouvoiement_6823216_3382.html",
+   "date": "2026-12-19T03:47:11.000Z"
+  },
+  {
+   "cat": "International",
+   "src": "BBC",
+   "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+   "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-19T03:33:24.000Z"
+  },
+  {
+   "cat": "International",
+   "src": "BBC",
+   "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+   "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-19T03:10:23.000Z"
+  },
+  {
+   "cat": "À la une",
+   "src": "BBC",
+   "title": "Cambridge chancellor denies misconduct towards students after university investigation",
+   "link": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-19T03:02:12.000Z"
+  },
+  {
+   "cat": "International",
+   "src": "Le Monde",
+   "title": "Au Pérou, une coulée de boue fait au moins 21 morts dans un village de montagne",
+   "link": "https://www.lemonde.fr/international/article/2026/12/19/au-perou-une-coulee-de-boue-fait-au-moins-21-morts_6823117_3210.html",
+   "date": "2026-12-19T02:57:30.000Z"
+  },
+  {
+   "cat": "International",
+   "src": "Le Monde",
+   "title": "Les Etats-Unis ouvrent la voie à l’expulsion de milliers de réfugiés somaliens n’ayant pas le statut de résident permanent",
+   "link": "https://www.lemonde.fr/international/article/2026/12/19/les-etats-unis-ouvrent-la-voie-a-l-expulsion-de-milliers-de-refugies-somaliens-n-ayant-pas-le-statut-de-resident-permanent_6823084_3210.html",
+   "date": "2026-12-19T02:40:37.000Z"
+  },
+  {
+   "cat": "International",
+   "src": "Le Monde",
+   "title": "Un militaire américain reconnu coupable de fraude pour avoir misé sur la chute de Nicolas Maduro, tout en étant impliqué dans sa capture",
+   "link": "https://www.lemonde.fr/international/article/2026/12/19/un-militaire-americain-reconnu-coupable-de-fraude-pour-avoir-mise-sur-la-chute-de-nicolas-maduro-tout-en-etant-implique-dans-sa-capture_6823018_3210.html",
+   "date": "2026-12-19T00:57:12.000Z"
   },
   {
    "cat": "À la une",
    "src": "Le Monde",
-   "title": "Affaire Epstein : le Congrès inflige une humiliation à Donald Trump en surmontant son veto et impose plus de transparence",
-   "link": "https://www.lemonde.fr/international/article/2026/12/18/affaire-epstein-le-congres-inflige-une-humiliation-a-donald-trump-en-surmontant-son-veto-et-impose-plus-de-transparence_6822758_3210.html",
-   "date": "2026-12-18T04:30:36.000Z"
+   "title": "Euro de handball : victorieuses héroïques des favorites norvégiennes, les Bleues se qualifient pour la finale",
+   "link": "https://www.lemonde.fr/sport/article/2026/12/19/euro-de-handball-victorieuses-heroiques-des-favorites-norvegiennes-les-bleues-se-qualifient-pour-la-finale_6822985_3242.html",
+   "date": "2026-12-19T00:47:14.000Z"
+  },
+  {
+   "cat": "International",
+   "src": "BBC",
+   "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+   "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-19T00:33:50.000Z"
+  },
+  {
+   "cat": "À la une",
+   "src": "BBC",
+   "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
+   "link": "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-19T00:27:37.000Z"
+  },
+  {
+   "cat": "À la une",
+   "src": "BBC",
+   "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+   "link": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-19T00:16:22.000Z"
+  },
+  {
+   "cat": "International",
+   "src": "BBC",
+   "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+   "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-19T00:12:39.000Z"
+  },
+  {
+   "cat": "Culture et société",
+   "src": "Le Monde",
+   "title": "Un homme condamné à perpétuité pour les viols et le meurtre de Vanesa, 14 ans, en 2022 dans le Lot-et-Garonne",
+   "link": "https://www.lemonde.fr/societe/article/2026/12/19/un-homme-condamne-a-perpetuite-pour-les-viols-et-le-meurtre-de-vanesa-14-ans-en-2022-dans-le-lot-et-garonne_6822952_3224.html",
+   "date": "2026-12-19T00:06:20.000Z"
+  },
+  {
+   "cat": "À la une",
+   "src": "BBC",
+   "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+   "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T23:54:54.000Z"
+  },
+  {
+   "cat": "À la une",
+   "src": "BBC",
+   "title": "Grooming gangs made victims 'dig their own graves', inquiry told",
+   "link": "https://www.bbc.co.uk/news/articles/crgj3j26q4x4o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T22:46:45.000Z"
   },
   {
    "cat": "À la une",
    "src": "Le Monde",
-   "title": "« Nous sommes devenus votre voix » : lors de l’hommage à Ginette Kolinka, l’émotion des élèves et la gravité d’Emmanuel Macron contre « cet odieux antisémitisme »",
-   "link": "https://www.lemonde.fr/societe/article/2026/12/18/nous-sommes-devenus-votre-voix-lors-de-l-hommage-a-ginette-kolinka-l-emotion-des-eleves-et-la-gravite-d-emmanuel-macron-contre-cet-odieux-antisemitisme_6822756_3224.html",
-   "date": "2026-12-18T04:30:16.000Z"
+   "title": "Etats-Unis : Luigi Mangione condamné à trente-cinq ans de prison dans l’affaire du meurtre du patron d’UnitedHealthcare, à New York, en 2024",
+   "link": "https://www.lemonde.fr/international/article/2026/12/18/etats-unis-luigi-mangione-condamne-a-trente-cinq-ans-de-prison-dans-l-affaire-du-meurtre-du-patron-d-unitedhealthcare-a-new-york-en-2024_6822898_3210.html",
+   "date": "2026-12-18T21:55:26.000Z"
+  },
+  {
+   "cat": "International",
+   "src": "BBC",
+   "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+   "link": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T21:18:24.000Z"
+  },
+  {
+   "cat": "À la une",
+   "src": "BBC",
+   "title": "Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride",
+   "link": "https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T21:12:38.000Z"
+  },
+  {
+   "cat": "Culture et société",
+   "src": "Le Monde",
+   "title": "CNews lit à l’antenne un communiqué de l’Arcom évoquant des « propos à caractère discriminatoire » tenus sur la chaîne",
+   "link": "https://www.lemonde.fr/actualite-medias/article/2026/12/18/cnews-lit-a-l-antenne-un-communique-de-l-arcom-evoquant-des-propos-a-caractere-discriminatoire-tenus-sur-la-chaine_6822895_3236.html",
+   "date": "2026-12-18T20:57:10.000Z"
   },
   {
    "cat": "À la une",
    "src": "Le Monde",
-   "title": "Au procès Bolloré, la défense plaide « l’absence d’offre corruptrice » et demande la relaxe",
-   "link": "https://www.lemonde.fr/societe/article/2026/12/18/au-proces-bollore-la-defense-plaide-l-absence-d-offre-corruptrice-et-demande-la-relaxe_6822755_3224.html",
-   "date": "2026-12-18T04:30:14.000Z"
+   "title": "Emmanuel Macron a-t-il promis un stage à Hamza « la douane » ? L’Elysée répond à la polémique et assure que l’adolescent, connu des réseaux sociaux, n’a « aucun passe-droit »",
+   "link": "https://www.lemonde.fr/politique/article/2026/12/18/emmanuel-macron-a-t-il-promis-un-stage-a-hamza-la-douane-l-elysee-repond-a-la-polemique-et-assure-que-l-adolescent-connu-des-reseaux-sociaux-n-a-aucun-passe-droit_6822894_823448.html",
+   "date": "2026-12-18T20:48:24.000Z"
+  },
+  {
+   "cat": "International",
+   "src": "The Guardian",
+   "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
+   "link": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
+   "date": "2026-12-18T20:48:02.000Z"
+  },
+  {
+   "cat": "International",
+   "src": "Le Monde",
+   "title": "Washington place sur liste noire Megaspeed Indonésie, au cœur du scandale Nvidia",
+   "link": "https://www.lemonde.fr/international/article/2026/12/18/washington-place-sur-liste-noire-megaspeed-indonesie-au-c-ur-du-scandale-nvidia_6822893_3210.html",
+   "date": "2026-12-18T20:46:05.000Z"
+  },
+  {
+   "cat": "Culture et société",
+   "src": "Le Monde",
+   "title": "Des centaines de personnes réunies pour les obsèques du cuisinier chinois tué dans le métro de New York",
+   "link": "https://www.lemonde.fr/international/article/2026/12/18/des-centaines-de-personnes-reunies-pour-les-obseques-du-cuisinier-chinois-tue-dans-le-metro-de-new-york_6822889_3210.html",
+   "date": "2026-12-18T20:23:09.000Z"
+  },
+  {
+   "cat": "International",
+   "src": "The Guardian",
+   "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+   "link": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+   "date": "2026-12-18T20:06:26.000Z"
+  },
+  {
+   "cat": "International",
+   "src": "BBC",
+   "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+   "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T19:55:02.000Z"
   },
   {
    "cat": "À la une",
    "src": "Le Monde",
-   "title": "Aux Etats-Unis, le marché immobilier s’effondre, lourdement pénalisé par le coût élevé des crédits",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/18/aux-etats-unis-le-marche-immobilier-s-effondre-lourdement-penalise-par-le-cout-eleve-des-credits_6822754_3234.html",
-   "date": "2026-12-18T04:30:10.000Z"
+   "title": "Manifestations du 19 décembre : la justice confirme l’interdiction du défilé entre République et Nation, à Paris, alors que les autorités craignent un samedi sous haute tension",
+   "link": "https://www.lemonde.fr/societe/article/2026/12/18/manifestations-du-19-decembre-la-justice-confirme-l-interdiction-du-defile-entre-republique-et-nation-a-paris_6822887_3224.html",
+   "date": "2026-12-18T19:53:17.000Z"
   },
   {
-   "cat": "France",
+   "cat": "Environnement et sciences",
    "src": "Le Monde",
-   "title": "Le maire communiste de Noisy-le-Sec en garde à vue pour « apologie du terrorisme »",
-   "link": "https://www.lemonde.fr/politique/article/2026/12/18/le-maire-communiste-de-noisy-le-sec-en-garde-a-vue-pour-apologie-du-terrorisme_6822722_823448.html",
-   "date": "2026-12-18T04:00:13.000Z"
+   "title": "Dans le détroit d’Ormuz, au moins 200 attaques contre des navires commerciaux depuis le début de la guerre",
+   "link": "https://www.lemonde.fr/international/article/2026/12/18/dans-le-detroit-d-ormuz-au-moins-200-attaques-contre-des-navires-commerciaux-depuis-le-debut-de-la-guerre_6822884_3210.html",
+   "date": "2026-12-18T19:25:58.000Z"
+  },
+  {
+   "cat": "International",
+   "src": "The Guardian",
+   "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+   "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+   "date": "2026-12-18T19:23:13.000Z"
+  },
+  {
+   "cat": "Économie",
+   "src": "Le Monde",
+   "title": "Le BHV sera liquidé en janvier, près de 660 salariés vont être licenciés",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/18/le-bhv-sera-liquide-en-janvier-pres-de-660-salaries-vont-etre-licencies_6822882_3234.html",
+   "date": "2026-12-18T18:52:15.000Z"
+  },
+  {
+   "cat": "Environnement et sciences",
+   "src": "Le Monde",
+   "title": "Vinci, Bouygues et Eiffage chargés par EDF de construire les six premiers réacteurs nucléaires de nouvelle génération",
+   "link": "https://www.lemonde.fr/planete/article/2026/12/18/vinci-bouygues-et-eiffage-charges-par-edf-de-construire-les-six-premiers-reacteurs-nucleaires-de-nouvelle-generation_6822878_3244.html",
+   "date": "2026-12-18T18:26:07.000Z"
+  },
+  {
+   "cat": "Technologie",
+   "src": "BBC",
+   "title": "007 will return - James Bond game sequel revealed to be in the works",
+   "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T18:08:57.000Z"
+  },
+  {
+   "cat": "Économie",
+   "src": "Le Monde",
+   "title": "Dans « Le Visage du capital », Laurent Binet relate sans temps mort le procès Lafarge",
+   "link": "https://www.lemonde.fr/idees/article/2026/12/18/dans-le-visage-du-capital-laurent-binet-relate-sans-temps-mort-le-proces-lafarge_6822875_3232.html",
+   "date": "2026-12-18T18:00:04.000Z"
+  },
+  {
+   "cat": "Économie",
+   "src": "Le Monde",
+   "title": "SNCF : le déraillement d’une rame d’essai Oxygène perturbe la ligne Paris-Orléans-Limoges-Toulouse et menace le calendrier du renouvellement des vieux trains Corail",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/18/sncf-le-deraillement-d-une-rame-d-essai-oxygene-perturbe-la-ligne-paris-orleans-limoges-toulouse-et-menace-le-calendrier-du-renouvellement-des-vieux-trains-corail_6822872_3234.html",
+   "date": "2026-12-18T17:29:28.000Z"
+  },
+  {
+   "cat": "Économie",
+   "src": "Le Monde",
+   "title": "Airbags Takata : l’accord de médiation contesté",
+   "link": "https://www.lemonde.fr/argent/article/2026/12/18/airbags-takata-l-accord-de-mediation-conteste_6822870_1657007.html",
+   "date": "2026-12-18T17:23:39.000Z"
+  },
+  {
+   "cat": "International",
+   "src": "The Guardian",
+   "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
+   "link": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police",
+   "date": "2026-12-18T17:18:16.000Z"
+  },
+  {
+   "cat": "Culture et société",
+   "src": "Le Monde",
+   "title": "Un apéro avec le chanteur Christophe Willem : « Cette voix qui avait toujours été un complexe, c’était ce qui plaisait aux gens »",
+   "link": "https://www.lemonde.fr/m-perso/article/2026/12/18/un-apero-avec-le-chanteur-christophe-willem-cette-voix-qui-avait-toujours-ete-un-complexe-c-etait-ce-qui-plaisait-aux-gens_6822866_4497916.html",
+   "date": "2026-12-18T17:00:01.000Z"
+  },
+  {
+   "cat": "À la une",
+   "src": "BBC",
+   "title": "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?",
+   "link": "https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T16:36:56.000Z"
+  },
+  {
+   "cat": "Culture et société",
+   "src": "Le Monde",
+   "title": "« Le Conte de deux cités » sur Prime Video : le regard de Dickens sur la Révolution française",
+   "link": "https://www.lemonde.fr/culture/article/2026/12/18/le-conte-de-deux-cites-sur-prime-video-le-regard-de-dickens-sur-la-revolution-francaise_6822859_3246.html",
+   "date": "2026-12-18T16:30:11.000Z"
+  },
+  {
+   "cat": "Économie",
+   "src": "BBC",
+   "title": "We have never seen this many cyber-attacks. This is why they're happening",
+   "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T16:25:48.000Z"
+  },
+  {
+   "cat": "Économie",
+   "src": "Le Monde",
+   "title": "Agriculture : Agrial et Terrena fusionnent pour former Orizera, la première coopérative de France",
+   "link": "https://www.lemonde.fr/economie-francaise/article/2026/12/18/agriculture-agrial-et-terrena-fusionnent-pour-former-orizera-la-premiere-cooperative-de-france_6822857_1656968.html",
+   "date": "2026-12-18T16:11:13.000Z"
+  },
+  {
+   "cat": "Environnement et sciences",
+   "src": "Le Monde",
+   "title": "L’Etat assouplit encore un peu plus les règles de tirs sur les loups, accédant aux demandes des agriculteurs",
+   "link": "https://www.lemonde.fr/planete/article/2026/12/18/l-etat-assouplit-encore-un-peu-plus-les-regles-de-tirs-sur-les-loups-accedant-aux-demandes-des-agriculteurs_6822855_3244.html",
+   "date": "2026-12-18T16:03:34.000Z"
+  },
+  {
+   "cat": "Culture et société",
+   "src": "Le Monde",
+   "title": "Cinq albums à découvrir cette semaine, de la collaboration entre Yamê et Phazz aux souvenirs d’enfance de Joao Marcondes",
+   "link": "https://www.lemonde.fr/culture/article/2026/12/18/cinq-albums-a-decouvrir-cette-semaine-de-la-collaboration-entre-yame-et-phazz-aux-souvenirs-d-enfance-de-joao-marcondes_6822852_3246.html",
+   "date": "2026-12-18T16:00:04.000Z"
+  },
+  {
+   "cat": "Technologie",
+   "src": "Le Monde",
+   "title": "Sur Facebook et Instagram, les publicités pour des produits « bien-être » douteux symbole de la modération défaillante",
+   "link": "https://www.lemonde.fr/pixels/article/2026/12/18/sur-facebook-et-instagram-les-publicites-pour-des-produits-bien-etre-douteux-symbole-de-la-moderation-defaillante_6822850_4408996.html",
+   "date": "2026-12-18T15:44:25.000Z"
+  },
+  {
+   "cat": "Culture et société",
+   "src": "Le Monde",
+   "title": "Cinq films en streaming enneigés, féeriques ou horrifiques pour les fêtes de fin d’année",
+   "link": "https://www.lemonde.fr/culture/article/2026/12/18/cinq-films-en-streaming-enneiges-feeriques-ou-horrifiques-pour-les-fetes-de-fin-d-annee_6822846_3246.html",
+   "date": "2026-12-18T15:30:03.000Z"
+  },
+  {
+   "cat": "Technologie",
+   "src": "BBC",
+   "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T15:20:54.000Z"
+  },
+  {
+   "cat": "Environnement et sciences",
+   "src": "Le Monde",
+   "title": "Rosatom, le géant du nucléaire russe, conforte sa position de levier d’influence du Kremlin à l’étranger",
+   "link": "https://www.lemonde.fr/international/article/2026/12/18/rosatom-le-geant-du-nucleaire-russe-conforte-sa-position-de-levier-d-influence-du-kremlin-a-l-etranger_6822843_3210.html",
+   "date": "2026-12-18T15:00:06.000Z"
+  },
+  {
+   "cat": "Environnement et sciences",
+   "src": "Le Monde",
+   "title": "Après l’inauguration d’un tunnelier « Rachel » Carson par David Lisnard à Cannes, les héritiers et l’éditeur de la pionnière de l’écologie dénoncent une « usurpation »",
+   "link": "https://www.lemonde.fr/planete/article/2026/12/18/apres-l-inauguration-d-un-tunnelier-rachel-carson-par-david-lisnard-a-cannes-les-heritiers-et-l-editeur-de-la-pionniere-de-l-ecologie-denoncent-une-usurpation_6822832_3244.html",
+   "date": "2026-12-18T13:40:32.000Z"
+  },
+  {
+   "cat": "Culture et société",
+   "src": "Le Monde",
+   "title": "Les joyaux de la Couronne d’Autriche, cachés depuis un siècle, enfin exposés au Canada",
+   "link": "https://www.lemonde.fr/culture/article/2026/12/18/les-joyaux-de-la-couronne-d-autriche-caches-depuis-un-siecle-enfin-exposes-au-canada_6822828_3246.html",
+   "date": "2026-12-18T13:00:05.000Z"
+  },
+  {
+   "cat": "Culture et société",
+   "src": "Le Monde",
+   "title": "« L’allergie au goût esthétique des autres se répand comme un virus sans remède chez les politiques et militants de tout poil »",
+   "link": "https://www.lemonde.fr/idees/article/2026/12/18/l-allergie-au-gout-esthetique-des-autres-se-repand-comme-un-virus-sans-remede-chez-les-politiques-et-militants-de-tout-poil_6822824_3232.html",
+   "date": "2026-12-18T12:30:09.000Z"
+  },
+  {
+   "cat": "Économie",
+   "src": "BBC",
+   "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+   "link": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T12:20:42.000Z"
+  },
+  {
+   "cat": "Environnement et sciences",
+   "src": "Le Monde",
+   "title": "Au Bangladesh, de mystérieuses morts en série parmi les employés d’une centrale nucléaire du géant russe Rosatom",
+   "link": "https://www.lemonde.fr/international/article/2026/12/18/au-bangladesh-de-mysterieuses-morts-en-serie-frappent-des-employes-d-une-centrale-nucleaire-du-geant-russe-rosatom_6822819_3210.html",
+   "date": "2026-12-18T12:00:08.000Z"
+  },
+  {
+   "cat": "Culture et société",
+   "src": "Le Monde",
+   "title": "Mort de William Sheller : retrouvez les images marquantes de sa carrière de chanteur et compositeur",
+   "link": "https://www.lemonde.fr/disparitions/video/2026/12/18/mort-de-william-sheller-retrouvez-les-images-marquantes-de-sa-carriere-de-chanteur-et-compositeur_6822814_3382.html",
+   "date": "2026-12-18T11:01:25.000Z"
+  },
+  {
+   "cat": "Technologie",
+   "src": "Le Monde",
+   "title": "« Les exigences de preuve s’appliquent à tous les produits de santé, et il n’y a aucune raison d’en dispenser l’IA et les outils numériques destinés aux soins »",
+   "link": "https://www.lemonde.fr/sciences/article/2026/12/18/les-exigences-de-preuve-s-appliquent-a-tous-les-produits-de-sante-et-il-n-y-a-aucune-raison-d-en-dispenser-l-ia-et-les-outils-numeriques-destines-aux-soins_6822808_1650684.html",
+   "date": "2026-12-18T10:30:10.000Z"
+  },
+  {
+   "cat": "Économie",
+   "src": "BBC",
+   "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
+   "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T10:28:56.000Z"
+  },
+  {
+   "cat": "Économie",
+   "src": "BBC",
+   "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+   "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T08:12:12.000Z"
+  },
+  {
+   "cat": "Économie",
+   "src": "BBC",
+   "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+   "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T07:48:21.000Z"
+  },
+  {
+   "cat": "Technologie",
+   "src": "Le Monde",
+   "title": "Octave Klaba, fondateur d’OVHcloud : « On n’a pas d’autre choix que de maîtriser nos technologies en Europe »",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/18/octave-klaba-fondateur-d-ovhcloud-on-n-a-pas-d-autre-choix-que-de-maitriser-nos-technologies-en-europe_6822782_3234.html",
+   "date": "2026-12-18T07:07:36.000Z"
   },
   {
    "cat": "Technologie",
    "src": "BBC",
    "title": "Anthropic unveils hundreds of potential biological AI discoveries",
    "link": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-18T03:17:44.000Z"
-  },
-  {
-   "cat": "À la une",
-   "src": "BBC",
-   "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
-   "link": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-18T03:13:59.000Z"
-  },
-  {
-   "cat": "À la une",
-   "src": "BBC",
-   "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
-   "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-18T02:38:57.000Z"
-  },
-  {
-   "cat": "International",
-   "src": "Le Monde",
-   "title": "Attentat antisémite de Sydney : un raté dans le port d’armes octroyé à l’un des auteurs, selon l’enquête",
-   "link": "https://www.lemonde.fr/international/article/2026/12/18/attentat-antisemite-de-sydney-un-rate-dans-le-port-d-armes-octroye-a-l-un-des-auteurs-selon-l-enquete_6822690_3210.html",
-   "date": "2026-12-18T02:38:23.000Z"
+   "date": "2026-12-18T07:06:04.000Z"
   },
   {
    "cat": "Technologie",
    "src": "Le Monde",
-   "title": "IA : Anthropic publie des pistes de découvertes en biologie moléculaire et offre jusqu’à 100 millions de dollars pour des chercheurs prêts à les tester",
-   "link": "https://www.lemonde.fr/pixels/article/2026/12/18/ia-anthropic-publie-des-pistes-de-decouvertes-en-biologie-moleculaire-et-offre-jusqu-a-100-millions-de-dollars-pour-des-chercheurs-prets-a-les-tester_6822689_4408996.html",
-   "date": "2026-12-18T02:14:16.000Z"
+   "title": "Nvidia : les contre-feux d’Howard Lutnick, le secrétaire au commerce, face aux questions pressantes des sénateurs américains",
+   "link": "https://www.lemonde.fr/international/article/2026/12/18/scandale-nvidia-face-aux-questions-pressantes-des-senateurs-americains-les-contre-feux-du-secretaire-au-commerce-howard-lutnick_6822764_3210.html",
+   "date": "2026-12-18T05:00:10.000Z"
   },
   {
-   "cat": "Économie",
+   "cat": "Technologie",
+   "src": "Le Monde",
+   "title": "IA : Anthropic publie des pistes de découvertes en biologie moléculaire et prévoit jusqu’à 100 millions de dollars pour aider des chercheurs à les tester",
+   "link": "https://www.lemonde.fr/pixels/article/2026/12/18/ia-anthropic-publie-des-pistes-de-decouvertes-en-biologie-moleculaire-et-offre-jusqu-a-100-millions-de-dollars-pour-des-chercheurs-prets-a-les-tester_6822689_4408996.html",
+   "date": "2026-12-18T02:14:12.000Z"
+  },
+  {
+   "cat": "Technologie",
    "src": "BBC",
    "title": "Crypto thefts soar past $9bn to new high, researchers say",
    "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-18T02:13:28.000Z"
   },
   {
-   "cat": "International",
+   "cat": "Économie",
    "src": "BBC",
-   "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-   "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-18T02:02:10.000Z"
-  },
-  {
-   "cat": "International",
-   "src": "Le Monde",
-   "title": "Au Québec, le projet d’une troisième semaine de vacances par an fait des vagues",
-   "link": "https://www.lemonde.fr/international/article/2026/12/18/au-quebec-le-projet-d-une-troisieme-semaine-de-vacances-par-an-fait-des-vagues_6822688_3210.html",
-   "date": "2026-12-18T02:00:11.000Z"
-  },
-  {
-   "cat": "À la une",
-   "src": "BBC",
-   "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
-   "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-18T00:32:48.000Z"
+   "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
+   "link": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-18T00:42:47.000Z"
   },
   {
    "cat": "Économie",
@@ -177,53 +562,18 @@
    "date": "2026-12-18T00:02:50.000Z"
   },
   {
-   "cat": "À la une",
+   "cat": "Économie",
    "src": "BBC",
    "title": "Why some cyclists run red lights - and what could stop them",
    "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-18T00:01:55.000Z"
   },
   {
-   "cat": "À la une",
+   "cat": "Technologie",
    "src": "BBC",
-   "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-   "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-17T23:57:19.000Z"
-  },
-  {
-   "cat": "International",
-   "src": "BBC",
-   "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+   "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
    "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-17T23:22:33.000Z"
-  },
-  {
-   "cat": "À la une",
-   "src": "Le Monde",
-   "title": "Le Conseil d’Etat contredit le tribunal administratif de Paris et rétablit, pour une journée, l’interdiction de rassemblement autour de seize lycées parisiens",
-   "link": "https://www.lemonde.fr/societe/article/2026/12/18/le-conseil-d-etat-contredit-le-tribunal-administratif-de-paris-et-retablit-pour-une-journee-l-interdiction-de-rassemblement-autour-de-seize-lycees-parisiens_6822655_3224.html",
-   "date": "2026-12-17T23:12:42.000Z"
-  },
-  {
-   "cat": "International",
-   "src": "Le Monde",
-   "title": "Le Congrès américain interdit l’importation de voitures chinoises",
-   "link": "https://www.lemonde.fr/international/article/2026/12/17/le-congres-americain-interdit-l-importation-de-voitures-chinoises_6822625_3210.html",
-   "date": "2026-12-17T22:50:13.000Z"
-  },
-  {
-   "cat": "International",
-   "src": "BBC",
-   "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-   "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-17T22:13:02.000Z"
-  },
-  {
-   "cat": "International",
-   "src": "Le Monde",
-   "title": "Les Etats-Unis enregistrent un solde migratoire négatif pour la première fois depuis « des décennies »",
-   "link": "https://www.lemonde.fr/international/article/2026/12/17/les-etats-unis-enregistrent-un-solde-migratoire-negatif-pour-la-premiere-fois-depuis-des-decennies_6822624_3210.html",
-   "date": "2026-12-17T22:01:38.000Z"
   },
   {
    "cat": "International",
@@ -233,168 +583,7 @@
    "date": "2026-12-17T21:58:47.000Z"
   },
   {
-   "cat": "Économie",
-   "src": "Le Monde",
-   "title": "SNCF : la grève sur la ligne L, en banlieue ouest de Paris, reconduite jusqu’à lundi",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/17/sncf-la-greve-sur-la-ligne-l-en-banlieue-ouest-de-paris-reconduite-jusqu-a-lundi_6822623_3234.html",
-   "date": "2026-12-17T21:43:22.000Z"
-  },
-  {
-   "cat": "International",
-   "src": "Le Monde",
-   "title": "Cuba dénonce une intensification des vols de reconnaissance militaire américains en 2026",
-   "link": "https://www.lemonde.fr/international/article/2026/12/17/cuba-denonce-une-intensification-des-vols-de-reconnaissance-militaire-americains-en-2026_6822622_3210.html",
-   "date": "2026-12-17T21:06:38.000Z"
-  },
-  {
-   "cat": "International",
-   "src": "BBC",
-   "title": "At least 13 killed by mudslide in Peruvian Andes",
-   "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-17T20:51:07.000Z"
-  },
-  {
-   "cat": "À la une",
-   "src": "BBC",
-   "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-   "link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-17T20:47:12.000Z"
-  },
-  {
-   "cat": "Culture et société",
-   "src": "Le Monde",
-   "title": "Trois lectures pour s’émerveiller des petites joies du quotidien",
-   "link": "https://www.lemonde.fr/intimites/article/2026/12/17/trois-lectures-pour-s-emerveiller-des-petites-joies-du-quotidien_6822619_6190330.html",
-   "date": "2026-12-17T20:00:02.000Z"
-  },
-  {
-   "cat": "À la une",
-   "src": "Le Monde",
-   "title": "Présidentielle 2027 : Raphaël Glucksmann en « activiste de la réindustrialisation » à Florange, avant un ralliement de Bernard Cazeneuve",
-   "link": "https://www.lemonde.fr/politique/article/2026/12/17/presidentielle-2027-raphael-glucksmann-en-activiste-de-la-reindustrialisation-a-florange-avant-un-ralliement-de-bernard-cazeneuve_6822618_823448.html",
-   "date": "2026-12-17T19:53:04.000Z"
-  },
-  {
-   "cat": "France",
-   "src": "Le Monde",
-   "title": "Paris-Toulouse : des « dégâts très importants » sur 200 kilomètres de voies sur la ligne Intercités, selon la SNCF",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/17/paris-toulouse-des-degats-tres-importants-sur-200-kilometres-de-voies-sur-la-ligne-intercites-selon-la-sncf_6822617_3234.html",
-   "date": "2026-12-17T19:51:44.000Z"
-  },
-  {
-   "cat": "France",
-   "src": "Le Monde",
-   "title": "Présidentielle 2027 : retrouvez l’actualité politique du 13 au 17 décembre",
-   "link": "https://www.lemonde.fr/politique/live/2026/12/17/en-direct-presidentielle-2027-le-point-sur-l-actualite-politique-en-fin-de-journee_6821351_823448.html",
-   "date": "2026-12-17T19:42:01.000Z"
-  },
-  {
-   "cat": "International",
-   "src": "The Guardian",
-   "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
-   "link": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
-   "date": "2026-12-17T19:21:42.000Z"
-  },
-  {
-   "cat": "France",
-   "src": "Le Monde",
-   "title": "Procès en appel des assistants parlementaires européens du MoDem : François Bayrou relaxé en l’« absence de preuve suffisante »",
-   "link": "https://www.lemonde.fr/politique/article/2026/12/17/proces-en-appel-des-assistants-parlementaires-europeens-du-modem-francois-bayrou-relaxe-en-l-absence-de-preuve-suffisante_6822614_823448.html",
-   "date": "2026-12-17T19:11:06.000Z"
-  },
-  {
-   "cat": "À la une",
-   "src": "BBC",
-   "title": "How MI5 stopped an Iran 'assassination' plot in London",
-   "link": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-17T18:28:09.000Z"
-  },
-  {
-   "cat": "À la une",
-   "src": "Le Monde",
-   "title": "EN DIRECT, guerre en Ukraine : la Russie est « prête » à se défendre contre toute attaque, répète Vladimir Poutine",
-   "link": "https://www.lemonde.fr/international/live/2026/12/17/en-direct-guerre-en-ukraine-la-russie-est-prete-a-se-defendre-contre-toute-attaque-repete-vladimir-poutine_6821338_3210.html",
-   "date": "2026-12-17T18:26:49.000Z"
-  },
-  {
-   "cat": "France",
-   "src": "Le Monde",
-   "title": "La mairie de Vierzon, d’extrême droite, maintient une crèche de Noël, malgré une décision de justice exigeant son retrait au nom de la laïcité",
-   "link": "https://www.lemonde.fr/politique/article/2026/12/17/la-mairie-d-extreme-droite-de-vierzon-maintient-une-creche-de-noel-malgre-une-decision-de-justice-exigeant-son-retrait-au-nom-de-la-laicite_6822612_823448.html",
-   "date": "2026-12-17T18:16:05.000Z"
-  },
-  {
-   "cat": "Technologie",
-   "src": "Le Monde",
-   "title": "Interdiction des réseaux sociaux aux moins de 15 ans : ce que contient le nouveau projet de loi présenté en conseil des ministres",
-   "link": "https://www.lemonde.fr/pixels/article/2026/12/17/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-ce-que-contient-le-nouveau-projet-de-loi-presente-en-conseil-des-ministres_6822610_4408996.html",
-   "date": "2026-12-17T18:05:47.000Z"
-  },
-  {
-   "cat": "Culture et société",
-   "src": "Le Monde",
-   "title": "Un « Lac des Cygnes » tout en échappées frémissantes au Grand-Théâtre de Bordeaux",
-   "link": "https://www.lemonde.fr/culture/article/2026/12/17/un-lac-des-cygnes-tout-en-echappees-fremissantes-au-grand-theatre-de-bordeaux_6822608_3246.html",
-   "date": "2026-12-17T18:00:24.000Z"
-  },
-  {
-   "cat": "Culture et société",
-   "src": "Le Monde",
-   "title": "« “Sortir du bois” n’est pas un livre “sur” Giacometti, mais l’histoire fait ressentir vivement plusieurs puissances de son œuvre »",
-   "link": "https://www.lemonde.fr/livres/article/2026/12/17/sortir-du-bois-n-est-pas-un-livre-sur-giacometti-mais-l-histoire-fait-ressentir-vivement-plusieurs-puissances-de-son-uvre_6822607_3260.html",
-   "date": "2026-12-17T18:00:13.000Z"
-  },
-  {
-   "cat": "International",
-   "src": "The Guardian",
-   "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
-   "link": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
-   "date": "2026-12-17T17:52:54.000Z"
-  },
-  {
-   "cat": "Économie",
-   "src": "BBC",
-   "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
-   "link": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-17T17:26:57.000Z"
-  },
-  {
-   "cat": "Économie",
-   "src": "Le Monde",
-   "title": "« Le Parisien » : un plan stratégique attendu début 2027, après 35 millions d’euros de pertes en 2026",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/17/le-parisien-un-plan-strategique-attendu-debut-2027-apres-35-millions-d-euros-de-pertes-en-2026_6822599_3234.html",
-   "date": "2026-12-17T17:19:18.000Z"
-  },
-  {
-   "cat": "International",
-   "src": "The Guardian",
-   "title": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO",
-   "link": "https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship",
-   "date": "2026-12-17T16:38:44.000Z"
-  },
-  {
-   "cat": "International",
-   "src": "BBC",
-   "title": "Five countries first to receive cash from UN loss and damage climate fund",
-   "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-17T16:38:34.000Z"
-  },
-  {
-   "cat": "Culture et société",
-   "src": "Le Monde",
-   "title": "« 120 jours avec un rein de cochon, la promesse des xénogreffes ? », sur Arte.tv : pallier la pénurie d’organes par le recours à « notre meilleure doublure »",
-   "link": "https://www.lemonde.fr/culture/article/2026/12/17/120-jours-avec-un-rein-de-cochon-la-promesse-des-xenogreffes-sur-arte-tv-pallier-la-penurie-d-organes-par-le-recours-a-notre-meilleure-doublure_6822584_3246.html",
-   "date": "2026-12-17T16:30:03.000Z"
-  },
-  {
    "cat": "Environnement et sciences",
-   "src": "Le Monde",
-   "title": "Budget 2027 : le passage en force de l’Etat sur la résiliation des contrats solaires provoque une large fronde",
-   "link": "https://www.lemonde.fr/planete/article/2026/12/17/budget-2027-le-passage-en-force-de-l-etat-sur-la-resiliation-des-contrats-solaires-provoque-une-large-fronde_6822582_3244.html",
-   "date": "2026-12-17T16:25:10.000Z"
-  },
-  {
-   "cat": "Technologie",
    "src": "Le Monde",
    "title": "La « fin » d’Anna’s Archive, l’un des plus gros sites de téléchargement illégal de livres et de documents",
    "link": "https://www.lemonde.fr/pixels/article/2026/12/17/la-fin-d-anna-s-archive-l-un-des-plus-gros-sites-de-telechargement-illegal-de-livres-et-de-documents_6822580_4408996.html",
@@ -405,63 +594,7 @@
    "src": "Le Monde",
    "title": "Jacqueline Bloch, la physicienne qui habille la lumière de matière",
    "link": "https://www.lemonde.fr/sciences/article/2026/12/17/jacqueline-bloch-la-physicienne-qui-habille-la-lumiere-de-matiere_6822576_1650684.html",
-   "date": "2026-12-17T16:00:25.000Z"
-  },
-  {
-   "cat": "Technologie",
-   "src": "Le Monde",
-   "title": "Les « sharp boys » du Kenya, ces escrocs en ligne qui étendent leur toile jusqu’aux Etats-Unis",
-   "link": "https://www.lemonde.fr/afrique/article/2026/12/17/les-sharp-boys-du-kenya-ces-escrocs-en-ligne-qui-etendent-leur-toile-jusqu-aux-etats-unis_6822573_3212.html",
-   "date": "2026-12-17T16:00:14.000Z"
-  },
-  {
-   "cat": "Technologie",
-   "src": "Le Monde",
-   "title": "Tuerie de Tumbler Ridge, au Canada : OpenAI mène une bataille judiciaire pour faire rejeter les poursuites engagées contre la firme aux Etats-Unis",
-   "link": "https://www.lemonde.fr/international/article/2026/12/17/tuerie-de-tumbler-ridge-au-canada-openai-mene-une-bataille-judiciaire-pour-faire-rejeter-les-poursuites-engagees-contre-la-firme-aux-etats-unis_6822571_3210.html",
-   "date": "2026-12-17T15:58:36.000Z"
-  },
-  {
-   "cat": "Technologie",
-   "src": "Le Monde",
-   "title": "De la condamnation de Mounim Sabhi à l’affaire Pormanove, les premiers pas du « bannissement numérique »",
-   "link": "https://www.lemonde.fr/pixels/article/2026/12/17/de-la-condamnation-de-mounim-sabhi-a-l-affaire-pormanove-les-premiers-pas-du-bannissement-numerique_6822568_4408996.html",
-   "date": "2026-12-17T15:34:20.000Z"
-  },
-  {
-   "cat": "Économie",
-   "src": "BBC",
-   "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
-   "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-17T15:34:08.000Z"
-  },
-  {
-   "cat": "Technologie",
-   "src": "Le Monde",
-   "title": "« Team du château » : un an de prison ferme pour l’influenceur Mounim Sabhi, accusé de violences et d’humiliations sur des personnes vulnérables",
-   "link": "https://www.lemonde.fr/pixels/article/2026/12/17/team-du-chateau-un-an-de-prison-ferme-pour-l-influenceur-mounim-sabhi-accuse-de-violences_6822566_4408996.html",
-   "date": "2026-12-17T15:17:46.000Z"
-  },
-  {
-   "cat": "Environnement et sciences",
-   "src": "Le Monde",
-   "title": "Les deux derniers pandas du ZooParc de Beauval ont quitté la France pour la Chine, en attendant un nouveau couple",
-   "link": "https://www.lemonde.fr/international/article/2026/12/17/les-deux-derniers-pandas-du-zoo-de-beauval-ont-quitte-la-france-pour-la-chine-en-attendant-un-nouveau-couple_6822561_3210.html",
-   "date": "2026-12-17T14:58:10.000Z"
-  },
-  {
-   "cat": "À la une",
-   "src": "BBC",
-   "title": "What's in the prime minister's plan?",
-   "link": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-17T14:24:29.000Z"
-  },
-  {
-   "cat": "Économie",
-   "src": "BBC",
-   "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-   "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-17T14:04:59.000Z"
+   "date": "2026-12-17T16:00:19.000Z"
   },
   {
    "cat": "Technologie",
@@ -473,44 +606,9 @@
   {
    "cat": "Environnement et sciences",
    "src": "Le Monde",
-   "title": "Pollution de l’eau potable : la France condamnée par la justice européenne pour son inaction contre les nitrates",
-   "link": "https://www.lemonde.fr/planete/article/2026/12/17/pollution-de-l-eau-potable-la-france-condamnee-par-la-justice-europeenne-pour-des-contaminations-aux-nitrates_6822547_3244.html",
-   "date": "2026-12-17T13:13:17.000Z"
-  },
-  {
-   "cat": "Technologie",
-   "src": "BBC",
-   "title": "England's esports team crowned champions of Europe",
-   "link": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-17T13:05:17.000Z"
-  },
-  {
-   "cat": "Environnement et sciences",
-   "src": "Le Monde",
-   "title": "Plus de 83 millions de dollars seront versés à cinq pays par le fonds international pour les pertes et dommages causés par le dérèglement climatique",
-   "link": "https://www.lemonde.fr/planete/article/2026/12/17/climat-le-fonds-international-pour-les-pertes-et-dommages-va-verser-83-6-millions-de-dollars-a-cinq-pays-vulnerables_6822535_3244.html",
-   "date": "2026-12-17T11:29:15.000Z"
-  },
-  {
-   "cat": "International",
-   "src": "BBC",
-   "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-   "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-17T11:20:14.000Z"
-  },
-  {
-   "cat": "Environnement et sciences",
-   "src": "Le Monde",
    "title": "« Pour vacciner contre les papillomavirus, il faut des soignants au collège toute l’année ! »",
    "link": "https://www.lemonde.fr/sciences/article/2026/12/17/pour-vacciner-contre-les-papillomavirus-il-faut-des-soignants-au-college-toute-l-annee_6822528_1650684.html",
    "date": "2026-12-17T10:30:07.000Z"
-  },
-  {
-   "cat": "Technologie",
-   "src": "BBC",
-   "title": "A company has been hacked and my data has been stolen - what should I do?",
-   "link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
-   "date": "2026-12-17T10:07:16.000Z"
   },
   {
    "cat": "International",
@@ -522,30 +620,9 @@
   {
    "cat": "Environnement et sciences",
    "src": "Le Monde",
-   "title": "En République démocratique du Congo, les abords dangereusement radioactifs des mines de cobalt",
-   "link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/17/en-republique-democratique-du-congo-les-abords-dangereusement-radioactifs-des-mines-de-cobalt_6822504_4355770.html",
-   "date": "2026-12-17T05:00:16.000Z"
-  },
-  {
-   "cat": "Environnement et sciences",
-   "src": "Le Monde",
-   "title": "Dans le Vercors, Pont-en-Royans contraint de sacrifier un quartier en raison de la multiplication des éboulements",
-   "link": "https://www.lemonde.fr/planete/article/2026/12/17/dans-le-vercors-pont-en-royans-contraint-de-sacrifier-un-quartier-en-raison-de-la-multiplication-des-eboulements_6822499_3244.html",
-   "date": "2026-12-17T05:00:05.000Z"
-  },
-  {
-   "cat": "Environnement et sciences",
-   "src": "Le Monde",
    "title": "Chez les néandertaliens, des techniques de boucherie différentes pour la viande humaine et celle de renne",
    "link": "https://www.lemonde.fr/sciences/article/2026/12/16/chez-les-neandertaliens-des-techniques-de-boucherie-differentes-pour-la-viande-humaine-et-celle-de-renne_6822266_1650684.html",
    "date": "2026-12-16T19:00:05.000Z"
-  },
-  {
-   "cat": "Environnement et sciences",
-   "src": "Le Monde",
-   "title": "« Les Techno-prophètes », une BD qui dénonce les méfaits environnementaux de l’IA",
-   "link": "https://www.lemonde.fr/idees/article/2026/12/16/les-techno-prophetes-une-bd-qui-denonce-les-mefaits-environnementaux-de-l-ia_6822258_3232.html",
-   "date": "2026-12-16T18:00:28.000Z"
   },
   {
    "cat": "Environnement et sciences",
@@ -569,25 +646,11 @@
    "date": "2026-12-16T12:00:10.000Z"
   },
   {
-   "cat": "Environnement et sciences",
-   "src": "Le Monde",
-   "title": "« La mise en péril financier du CNRS par l’Etat condamne de jeunes scientifiques à renoncer à une carrière dans la recherche publique française »",
-   "link": "https://www.lemonde.fr/idees/article/2026/12/16/la-mise-en-peril-financier-du-cnrs-par-l-etat-condamne-de-jeunes-scientifiques-a-renoncer-a-une-carriere-dans-la-recherche-publique-francaise_6822186_3232.html",
-   "date": "2026-12-16T11:30:09.000Z"
-  },
-  {
    "cat": "International",
    "src": "The Guardian",
    "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
    "link": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
    "date": "2026-12-15T05:00:12.000Z"
-  },
-  {
-   "cat": "International",
-   "src": "The Guardian",
-   "title": "Morocco appoints first ambassador to Israel to deepen ties",
-   "link": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
-   "date": "2026-12-14T22:54:23.000Z"
   }
  ]
 }
